@@ -32,6 +32,8 @@ button{font:inherit;color:inherit}
 :focus-visible{outline:2px solid var(--cobalt);outline-offset:3px;border-radius:6px}
 .skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--ink);color:#fff;padding:10px 16px;border-radius:999px}
 .skip:focus{top:12px}
+.toast{position:fixed;left:50%;bottom:24px;z-index:100;width:max-content;max-width:calc(100vw - 2*var(--gutter));transform:translate(-50%,12px);background:var(--ink);color:#fff;padding:12px 20px;border-radius:var(--r-md);font-size:.95rem;line-height:1.4;opacity:0;visibility:hidden;transition:opacity .3s var(--ease),transform .3s var(--ease),visibility .3s}
+.toast.is-on{opacity:1;visibility:visible;transform:translate(-50%,0)}
 .ic{width:1.15em;height:1.15em;flex:none}
 
 .display{font-size:clamp(3rem,1rem + 6.4vw,6rem);font-weight:800;font-stretch:112%;letter-spacing:-.04em;line-height:.92;text-wrap:balance}

@@ -26,7 +26,9 @@ Establish Guntis Jakovins as an independent IT specialist worth contacting to bu
 
 Guntis ships and operates their own products end to end, not only client work: a live forest/land auction platform with government data integrations, a GIS and data-sync stack behind it, published iOS/Android apps with on-device AI, and AI-driven video/music production pipelines. A visitor hires someone who has already run every layer in production.
 
-Headline: "Any build, with AI." Guntis is a developer, never a vibecoder: AI is a tool for speed, while the architecture, code review and tests are theirs. Copy must never say AI builds the work.
+Headline: "Any build, with AI." Guntis is a developer, never a vibecoder: AI is a tool for speed, while the architecture, code review and tests are theirs. Copy must never say AI builds the work. AI is framed two ways only: a specialty (AI built into client products) and a helper (speed). Latvian copy says "MI" (mākslīgais intelekts), never "AI".
+
+Location: based in Valmiera, Vidzeme (not Riga). Page titles lead with the searched service terms: website, app and automation development (LV: mājaslapu, lietotņu un automatizācijas izstrāde).
 
 ## Operating Context
 
@@ -38,7 +40,7 @@ Headline: "Any build, with AI." Guntis is a developer, never a vibecoder: AI is 
 
 - Services: websites and web platforms (Drupal 11, static, headless), mobile apps (Flutter, iOS/Android, Watch, CarPlay, Android Auto, Wear OS), automations and data pipelines (APIs, scraping, GIS, scheduled syncs), AI adoption consulting (agentic coding workflows, LLM features in CMS, on-device AI), security reviews and hardening (updates, access rights, logins, signed payment callbacks, backups, GDPR), dashboards, launch video.
 - Day job is presented generically: no employer named.
-- Contact: email develop@guncha.dev. No form, no booking link.
+- Contact: email develop@guncha.dev. No form, no booking link. Every mailto link also copies the address and shows a note, because mailto does nothing for visitors without a mail app.
 - Undecided / do not invent: prices, rates, availability dates, years of experience, client logos, testimonials.
 
 ## Brand Commitments

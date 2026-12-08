@@ -6,7 +6,7 @@
   const motion = root.classList.contains('motion') && hasGsap;
   if (!motion) root.classList.remove('motion');
 
-  /* Riga clock, where the page shows one */
+  /* Latvian time (Europe/Riga zone), where the page shows one */
   const clock = $('[data-clock]');
   if (clock) {
     const f = new Intl.DateTimeFormat(lv ? 'lv-LV' : 'en-GB', { timeZone: 'Europe/Riga', hour: '2-digit', minute: '2-digit' });
@@ -23,6 +23,24 @@
       label.textContent = btn.dataset.copied || 'Copied';
       setTimeout(() => { label.textContent = idle; }, 2200);
     });
+  });
+
+  /* mailto: does nothing when the visitor has no mail app set up, so every email link also copies the address and says so */
+  const toast = d.createElement('p');
+  toast.className = 'toast';
+  toast.setAttribute('role', 'status');
+  d.body.append(toast);
+  let toastT;
+  d.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="mailto:"]');
+    if (!a || !navigator.clipboard) return;
+    const addr = a.getAttribute('href').slice(7);
+    navigator.clipboard.writeText(addr).then(() => {
+      toast.textContent = lv ? `Adrese ${addr} nokopēta. Ja e-pasta lietotne neatvērās, ielīmējiet to savā e-pastā.` : `${addr} copied. If no mail app opened, paste it into your email.`;
+      toast.classList.add('is-on');
+      clearTimeout(toastT);
+      toastT = setTimeout(() => toast.classList.remove('is-on'), 6000);
+    }, () => {});
   });
 
   /* Films play while on screen; with reduced motion they wait for the viewer */
