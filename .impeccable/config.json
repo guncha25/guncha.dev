@@ -1,0 +1,36 @@
+{
+  "hook": {
+    "enabled": true,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  },
+  "buildPath": "code",
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "public/index.html",
+          "public/lv/index.html"
+        ],
+        "createdAt": "2026-12-08T08:56:25.400Z",
+        "reason": "Agent: every instance is intentional (screenshots and sample-app windows that run edge to edge inside rounded frames, chart bars anchored to their baseline, workflow node boxes whose content is centred by flex, tab bars sitting on their underline) or a misread (.contact has 96px side padding at 1440, checked in Chrome)"
+      },
+      {
+        "rule": "tight-leading",
+        "value": "*",
+        "files": [
+          "public/index.html",
+          "public/lv/index.html"
+        ],
+        "createdAt": "2026-12-08T08:56:25.430Z",
+        "reason": "Agent: the only instance is .shop-title, a two-line product heading inside the shop sample at line-height 1.15; checked in Chrome that no body copy on the page sits below 1.3"
+      }
+    ]
+  }
+}

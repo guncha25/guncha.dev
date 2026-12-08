@@ -1,0 +1,542 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-08T08:46:00Z",
+  "title": "Design System: guncha.dev",
+  "extensions": {
+    "colorMeta": {
+      "sheet": {
+        "role": "neutral",
+        "displayName": "Lavender Sheet",
+        "canonical": "#EEF0F6",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242528",
+          "#404247",
+          "#5F6166",
+          "#808287",
+          "#A3A5AA",
+          "#C7C9CD",
+          "#EDEEF2"
+        ]
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Night Ink",
+        "canonical": "#0C1524",
+        "tonalRamp": [
+          "#070B13",
+          "#1E2532",
+          "#384254",
+          "#566275",
+          "#778397",
+          "#99A6BB",
+          "#C0CADB",
+          "#E7EFFB"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#363F4E",
+        "tonalRamp": [
+          "#080B12",
+          "#1F2530",
+          "#394252",
+          "#586272",
+          "#798394",
+          "#9BA6B8",
+          "#C1CAD8",
+          "#E9EFF9"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#565F70",
+        "tonalRamp": [
+          "#080B12",
+          "#1F2530",
+          "#3A4252",
+          "#586173",
+          "#798395",
+          "#9BA5B8",
+          "#C1C9D9",
+          "#E9EFFA"
+        ]
+      },
+      "cobalt": {
+        "role": "primary",
+        "displayName": "Cobalt Signal",
+        "canonical": "#2140FF",
+        "tonalRamp": [
+          "#010037",
+          "#070577",
+          "#1200C7",
+          "#1F3AFA",
+          "#4975FC",
+          "#7BA1FF",
+          "#B2C9FD",
+          "#E7EFFF"
+        ]
+      },
+      "sky": {
+        "role": "secondary",
+        "displayName": "Sky Glow",
+        "canonical": "#93A2FF",
+        "tonalRamp": [
+          "#060429",
+          "#1A1B57",
+          "#313588",
+          "#4D57AD",
+          "#6D79D2",
+          "#8E9DF9",
+          "#BAC6FD",
+          "#EAEEFF"
+        ]
+      },
+      "viewport": {
+        "role": "neutral",
+        "displayName": "Viewport Black",
+        "canonical": "#0A0E14",
+        "tonalRamp": [
+          "#090B0F",
+          "#22252B",
+          "#3D424A",
+          "#5C626A",
+          "#7D838B",
+          "#A0A5AE",
+          "#C5C9D1",
+          "#EBEFF4"
+        ]
+      },
+      "on-viewport": {
+        "role": "neutral",
+        "displayName": "On Viewport",
+        "canonical": "#E6EAF0",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232529",
+          "#3F4247",
+          "#5E6167",
+          "#7F8388",
+          "#A2A5AB",
+          "#C6C9CE",
+          "#ECEFF2"
+        ]
+      },
+      "on-viewport-muted": {
+        "role": "neutral",
+        "displayName": "On Viewport Muted",
+        "canonical": "#A2ADBE",
+        "tonalRamp": [
+          "#080B12",
+          "#1F2530",
+          "#394351",
+          "#586271",
+          "#798393",
+          "#9BA6B7",
+          "#C1CAD7",
+          "#E8EFF9"
+        ]
+      },
+      "tint-mezabirza": {
+        "role": "tertiary",
+        "displayName": "Meža Birža Forest",
+        "canonical": "#123524",
+        "tonalRamp": [
+          "#020F07",
+          "#122B1E",
+          "#284A38",
+          "#476A57",
+          "#688C78",
+          "#8AAF9A",
+          "#B4D2C0",
+          "#DFF5E8"
+        ]
+      },
+      "tint-audia": {
+        "role": "tertiary",
+        "displayName": "Audia Blush",
+        "canonical": "#F2E4E0",
+        "tonalRamp": [
+          "#0F0A09",
+          "#2B2321",
+          "#4A3F3C",
+          "#6A5E5B",
+          "#8C7F7C",
+          "#AFA29E",
+          "#D1C6C3",
+          "#F4ECEA"
+        ]
+      },
+      "tint-kettle": {
+        "role": "tertiary",
+        "displayName": "Kettle Teal",
+        "canonical": "#0D4F5C",
+        "tonalRamp": [
+          "#000E14",
+          "#002B33",
+          "#054A57",
+          "#2F6B78",
+          "#528D9B",
+          "#75B0BE",
+          "#A4D2DE",
+          "#D5F5FE"
+        ]
+      },
+      "sample-ok": {
+        "role": "tertiary",
+        "displayName": "Sample Green",
+        "canonical": "#45D097",
+        "tonalRamp": [
+          "#001006",
+          "#002E1C",
+          "#034F34",
+          "#00744E",
+          "#1C996B",
+          "#2FC189",
+          "#80E0B3",
+          "#C2FFDF"
+        ]
+      },
+      "sample-warn": {
+        "role": "tertiary",
+        "displayName": "Sample Amber",
+        "canonical": "#F2B53F",
+        "tonalRamp": [
+          "#150800",
+          "#332100",
+          "#573D04",
+          "#7F5901",
+          "#A7791A",
+          "#D49910",
+          "#F0C16F",
+          "#FFECCD"
+        ]
+      },
+      "sample-high": {
+        "role": "tertiary",
+        "displayName": "Sample Orange",
+        "canonical": "#FF9F5A",
+        "tonalRamp": [
+          "#1B0300",
+          "#3D1A00",
+          "#663203",
+          "#954A00",
+          "#C16718",
+          "#E88A44",
+          "#FEB788",
+          "#FEEADD"
+        ]
+      },
+      "sample-crit": {
+        "role": "tertiary",
+        "displayName": "Sample Coral",
+        "canonical": "#FF7A70",
+        "tonalRamp": [
+          "#220000",
+          "#4E0003",
+          "#80020D",
+          "#AB2C2A",
+          "#D3524B",
+          "#FB766D",
+          "#FEB3AB",
+          "#FFE9E6"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The hero h1 only, fitted to one line with --fit and --fit-m."
+      },
+      "section-title": {
+        "displayName": "Section Title",
+        "purpose": "Work and Sample builds, one line above the case names."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "About and the contact prompt."
+      },
+      "case-name": {
+        "displayName": "Case Name",
+        "purpose": "Case names and the email address, widest stretch (118%)."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Service chapter headings inside the hero viewport."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "The sentence under a section title."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Buttons, nav and case roles."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Code, logs and URLs only (Martian Mono)."
+      }
+    },
+    "shadows": [
+      {
+        "name": "browser-frame",
+        "value": "0 0 0 1px rgba(255,255,255,.08), 0 50px 90px -40px rgba(0,0,0,.6)",
+        "purpose": "Screenshots in the Meža Birža stage."
+      },
+      {
+        "name": "phone",
+        "value": "0 0 0 1px rgba(255,255,255,.08) inset, 0 50px 80px -30px rgba(0,0,0,.55)",
+        "purpose": "Phone bezels in showcases."
+      },
+      {
+        "name": "tablet",
+        "value": "0 0 0 1px rgba(255,255,255,.08) inset, 0 60px 90px -40px rgba(0,0,0,.55)",
+        "purpose": "Tablet bezels in showcases."
+      },
+      {
+        "name": "watch",
+        "value": "0 30px 50px -20px rgba(0,0,0,.6)",
+        "purpose": "The Kettle watch stepping out of its frame."
+      },
+      {
+        "name": "sample-window",
+        "value": "0 50px 90px -60px rgba(12,21,36,.55)",
+        "purpose": "Ground shadow under a sample build; the only shadow that falls on the sheet."
+      },
+      {
+        "name": "selection-ring",
+        "value": "0 0 0 .2em rgba(147,162,255,.2)",
+        "purpose": "Selected node in the workflow sample."
+      },
+      {
+        "name": "nav-hairline",
+        "value": "0 1px 0 rgba(12,21,36,.12)",
+        "purpose": "Solid nav after the first screen, with backdrop blur 10px saturate 1.3."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expo-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "Button, link underline and chapter copy transitions (0.3s to 0.9s)."
+      },
+      {
+        "name": "lenis",
+        "value": "lerp 0.1, one instance, driven by gsap.ticker, feeds ScrollTrigger.update",
+        "purpose": "The only smooth scroller. Disabled with prefers-reduced-motion."
+      },
+      {
+        "name": "magnetic",
+        "value": "gsap.quickTo x 0.25, y 0.35, 0.5s power3, pointer:fine only",
+        "purpose": "Primary buttons and the email address."
+      },
+      {
+        "name": "heading-rise",
+        "value": "SplitText lines, mask, yPercent 105, 1.1s expo.out, stagger 0.08",
+        "purpose": "Section titles and case names as they arrive."
+      },
+      {
+        "name": "stage-open",
+        "value": "clip-path inset(8% 6% 8% 6% round 40px) to inset(0), scrub",
+        "purpose": "Showcases; the contact slab starts from inset(10% 5% 0 5%)."
+      },
+      {
+        "name": "world-pin",
+        "value": "viewport sticky, (chapters + 1) x 86vh of scroll",
+        "purpose": "Seven service chapters play inside the pinned hero stage."
+      },
+      {
+        "name": "fallbacks",
+        "value": "no .motion class, no is-world, poster shown, services plain, films get controls",
+        "purpose": "Reduced motion, no JavaScript and WebGL failure all show complete content."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "rail-collapse",
+        "value": "1180px"
+      },
+      {
+        "name": "samples-stack",
+        "value": "999px"
+      },
+      {
+        "name": "heads-single-column",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main call to action: email. Ink pill that fills cobalt on hover; magnetic on fine pointers.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">develop@guncha.dev</a>",
+      "css": ".ds-btn-primary{font-family:Archivo,system-ui,sans-serif;display:inline-flex;align-items:center;gap:10px;min-height:3.1rem;padding:0 1.5rem;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .3s cubic-bezier(.16,1,.3,1),border-color .3s cubic-bezier(.16,1,.3,1),color .3s cubic-bezier(.16,1,.3,1);background:#0C1524;color:#fff}.ds-btn-primary:hover{background:#2140FF;color:#fff}.ds-btn-primary:focus-visible{outline:2px solid #2140FF;outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary pill with a hairline outline; the small size carries case links.",
+      "html": "<a class=\"ds-btn-line\" href=\"#\">See the work</a> <a class=\"ds-btn-line ds-btn-line--sm\" href=\"#\">App Store</a>",
+      "css": ".ds-btn-line{font-family:Archivo,system-ui,sans-serif;display:inline-flex;align-items:center;gap:10px;min-height:3.1rem;padding:0 1.5rem;border-radius:999px;border:1px solid transparent;font-weight:600;font-size:1rem;text-decoration:none;white-space:nowrap;cursor:pointer;transition:background-color .3s cubic-bezier(.16,1,.3,1),border-color .3s cubic-bezier(.16,1,.3,1),color .3s cubic-bezier(.16,1,.3,1);border-color:rgba(12,21,36,.28);color:#0C1524;background:none}.ds-btn-line:hover{border-color:#0C1524}.ds-btn-line--sm{min-height:2.5rem;padding:0 1.1rem;font-size:.9rem}.ds-btn-line:focus-visible{outline:2px solid #2140FF;outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Fixed 68px bar: wordmark, section links, LV pill, primary Email me pill. Shown in its solid, blurred state.",
+      "html": "<header class=\"ds-nav\"><a class=\"ds-nav__brand\" href=\"#\">Guntis Jakovins</a><nav class=\"ds-nav__links\"><a href=\"#\">Services</a><a href=\"#\">Work</a><a href=\"#\">Samples</a><a href=\"#\">About</a></nav><a class=\"ds-nav__lang\" href=\"#\">LV</a><a class=\"ds-nav__cta\" href=\"#\">Email me</a></header>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:24px;height:68px;padding:0 24px;background:rgba(238,240,246,.9);box-shadow:0 1px 0 rgba(12,21,36,.12);color:#0C1524;font-family:Archivo,system-ui,sans-serif;border-radius:12px}.ds-nav a{color:inherit;text-decoration:none}.ds-nav__brand{margin-right:auto;font-weight:800;font-stretch:112%;font-size:1.05rem;letter-spacing:-.01em}.ds-nav__links{display:flex;gap:24px;font-weight:500;font-size:.95rem}.ds-nav__links a:hover{color:#2140FF}.ds-nav__lang{border:1px solid currentColor;border-radius:999px;padding:2px 9px;font-size:.8rem;font-weight:600;opacity:.85}.ds-nav__cta{background:#0C1524;color:#fff!important;border-radius:999px;min-height:2.5rem;padding:0 1.1rem;display:inline-flex;align-items:center;font-weight:600;font-size:.9rem;transition:background-color .3s}.ds-nav__cta:hover{background:#2140FF}.ds-nav a:focus-visible{outline:2px solid #2140FF;outline-offset:3px;border-radius:6px;}"
+    },
+    {
+      "name": "Case Head and Proof",
+      "kind": "custom",
+      "refersTo": "case-name",
+      "description": "Case name at widest stretch, role in ink muted, intro, and one proof sentence with an inline heavy number under a full ink rule.",
+      "html": "<div class=\"ds-case\"><h3 class=\"ds-case__name\">Meža Birža</h3><p class=\"ds-case__role\">Web platform, lead developer since 2020</p><p class=\"ds-case__fact\"><b>92%</b> of the platform’s 3,235 commits since 2020 are mine.</p></div>",
+      "css": ".ds-case{font-family:Archivo,system-ui,sans-serif;color:#0C1524;max-width:30rem}.ds-case__name{margin:0;font-size:3.4rem;font-weight:800;font-stretch:118%;letter-spacing:-.04em;line-height:.95}.ds-case__role{margin:1rem 0 0;font-size:1rem;font-weight:600;color:#565F70}.ds-case__fact{margin:2rem 0 0;padding-top:1.4rem;border-top:1px solid #0C1524;font-size:1.25rem;line-height:1.4;color:#363F4E;max-width:24em}.ds-case__fact b{display:inline-block;font-size:2.3em;font-weight:800;font-stretch:118%;letter-spacing:-.04em;line-height:.9;color:#0C1524;margin-right:.14em;vertical-align:-.06em}"
+    },
+    {
+      "name": "Product Showcase Stage",
+      "kind": "card",
+      "refersTo": "showcase-mezabirza",
+      "description": "Rounded product-tinted stage with a browser frame and a phone at different depths. Shown in the Meža Birža green; Audia is blush (#F2E4E0), Kettle teal (#0D4F5C).",
+      "html": "<div class=\"ds-stage\"><figure class=\"ds-browser\"><div class=\"ds-browser__bar\"><span>mezabirza.lv</span></div><div class=\"ds-browser__body\"></div></figure><figure class=\"ds-phone\"><div></div></figure></div>",
+      "css": ".ds-stage{position:relative;aspect-ratio:16/8.6;min-width:420px;border-radius:28px;overflow:hidden;background:radial-gradient(120% 90% at 70% 0%,#1C4A33 0,#0E2A1C 60%) #123524;isolation:isolate}.ds-browser{position:absolute;left:12%;top:10%;width:62%;margin:0;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(255,255,255,.08),0 50px 90px -40px rgba(0,0,0,.6)}.ds-browser__bar{height:2.3em;display:flex;align-items:center;justify-content:center;background:#F1F3F5;border-bottom:1px solid rgba(12,21,36,.08);font:11px \"Martian Mono\",ui-monospace,Menlo,monospace;color:#565F70}.ds-browser__body{aspect-ratio:2400/1500;background:linear-gradient(135deg,#E9EEE9,#CFDCD2)}.ds-phone{position:absolute;right:8%;top:44%;width:16%;margin:0;aspect-ratio:900/1956;border-radius:15%/7%;background:#0B0F16;padding:1.5%;box-shadow:0 0 0 1px rgba(255,255,255,.08) inset,0 50px 80px -30px rgba(0,0,0,.55)}.ds-phone div{height:100%;border-radius:13%/6%;background:linear-gradient(160deg,#2A5C44,#123524)}"
+    },
+    {
+      "name": "Hero Viewport Chapter",
+      "kind": "custom",
+      "refersTo": "world-viewport",
+      "description": "Dark rounded stage with a chapter on the left over a scrim and the hairline chapter rail along the bottom.",
+      "html": "<div class=\"ds-vp\"><article class=\"ds-vp__svc\"><span class=\"ds-vp__balloon\">1</span><h3>Websites and shops</h3><p>Company sites, online shops, marketplaces and member portals.</p><p class=\"ds-vp__proof\">Running now: <a href=\"#\">mezabirza.lv</a></p></article><nav class=\"ds-vp__rail\"><a aria-current=\"true\" href=\"#\"><i>1</i></a><a href=\"#\"><i>2</i></a><a href=\"#\"><i>3</i></a><a href=\"#\"><i>4</i></a><a href=\"#\"><i>5</i></a></nav></div>",
+      "css": ".ds-vp{position:relative;min-height:340px;border-radius:28px;overflow:hidden;background:#0A0E14;color:#E6EAF0;font-family:Archivo,system-ui,sans-serif;isolation:isolate}.ds-vp::before{content:\"\";position:absolute;inset:0;background:linear-gradient(90deg,rgba(10,14,20,.9),rgba(10,14,20,.72) 26%,rgba(10,14,20,0) 54%)}.ds-vp__svc{position:relative;max-width:22rem;padding:36px 36px 72px}.ds-vp__balloon{display:grid;place-items:center;width:2.3rem;height:2.3rem;border-radius:50%;background:#2140FF;color:#fff;font:500 .78rem \"Martian Mono\",ui-monospace,Menlo,monospace;margin-bottom:1.2rem}.ds-vp h3{margin:0 0 1rem;color:#fff;font-size:2.2rem;font-weight:800;font-stretch:112%;letter-spacing:-.03em;line-height:.98}.ds-vp p{margin:0;color:#D5DBE6}.ds-vp__proof{margin-top:1rem!important;padding-top:.8rem;border-top:1px solid rgba(230,234,240,.14);color:#A2ADBE!important;font-size:.95rem}.ds-vp__proof a{color:#93A2FF}.ds-vp__proof a:hover{color:#fff}.ds-vp__rail{position:absolute;left:36px;right:36px;bottom:16px;display:flex;gap:10px}.ds-vp__rail a{flex:1;padding-top:.75rem;border-top:1px solid rgba(230,234,240,.22);color:#A2ADBE;font:.8rem \"Martian Mono\",ui-monospace,Menlo,monospace;text-decoration:none;text-align:center;transition:color .3s,border-color .3s}.ds-vp__rail i{font-style:normal}.ds-vp__rail a:hover{color:#fff;border-top-color:rgba(230,234,240,.6)}.ds-vp__rail a[aria-current]{color:#fff;border-top-color:#fff}.ds-vp a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:6px}"
+    },
+    {
+      "name": "Sample Build Window",
+      "kind": "card",
+      "refersTo": "sample-stage",
+      "description": "Dark rounded stage with a bezel and URL bar around a product UI; the \"Sample data\" tag is mandatory.",
+      "html": "<div class=\"ds-xb\"><div class=\"ds-xb__win\"><div class=\"ds-xb__bar\"><span class=\"ds-xb__url\">lumen.example/orders</span></div><div class=\"ds-xb__app\"><b>Lumen Supply / Order to invoice</b><span class=\"ds-xb__tag\">Sample data</span><ol><li><time>14:02:11</time> order.created <i>ok</i></li><li><time>14:02:12</time> stock.reserved <i>ok</i></li></ol></div></div></div>",
+      "css": ".ds-xb{padding:8px;border-radius:24px;background:#0A0E14;box-shadow:0 50px 90px -60px rgba(12,21,36,.55);font-family:Archivo,system-ui,sans-serif}.ds-xb__win{border-radius:16px;overflow:hidden;background:#0E131B;box-shadow:0 0 0 1px rgba(230,234,240,.17);color:#E6EAF0}.ds-xb__bar{display:flex;justify-content:center;align-items:center;height:2.6em;background:#0B1017;border-bottom:1px solid rgba(230,234,240,.09)}.ds-xb__url{padding:.3em 1.1em;border-radius:999px;background:#141B26;color:#A2ADBE;font:12px \"Martian Mono\",ui-monospace,Menlo,monospace}.ds-xb__app{padding:16px;font-size:15px;line-height:1.35}.ds-xb__app b{font-weight:600;margin-right:10px}.ds-xb__tag{font-size:.8em;font-weight:600;padding:.42em .65em;border-radius:.45em;border:1px solid rgba(230,234,240,.17);color:#A2ADBE}.ds-xb ol{list-style:none;margin:14px 0 0;padding:0;font:12px/1.9 \"Martian Mono\",ui-monospace,Menlo,monospace;color:#A2ADBE}.ds-xb time{color:#8794A6}.ds-xb i{font-style:normal;color:#45D097}"
+    },
+    {
+      "name": "Contact Slab",
+      "kind": "custom",
+      "refersTo": "contact-slab",
+      "description": "Ink slab with rounded top corners and the huge email address with a sky underline that sweeps in on hover.",
+      "html": "<section class=\"ds-contact\"><p class=\"ds-contact__lede\">A few sentences are enough, in English or Latvian.</p><a class=\"ds-mail\" href=\"#\">develop@guncha.dev</a><div class=\"ds-contact__row\"><a class=\"ds-contact__btn\" href=\"#\">Copy address</a><a href=\"#\">LinkedIn</a><a href=\"#\">GitHub</a></div></section>",
+      "css": ".ds-contact{border-radius:28px 28px 0 0;background:#0C1524;color:#E6EAF0;padding:56px 40px 40px;font-family:Archivo,system-ui,sans-serif}.ds-contact__lede{margin:0;color:#A2ADBE;font-size:1.2rem}.ds-mail{display:inline-block;margin:36px 0 24px;font-size:3rem;font-weight:800;font-stretch:118%;letter-spacing:-.04em;line-height:1.05;white-space:nowrap;text-decoration:none;color:#fff;background:linear-gradient(#93A2FF,#93A2FF) 0 100%/0 3px no-repeat;padding-bottom:.08em;transition:background-size .6s cubic-bezier(.16,1,.3,1)}.ds-mail:hover{background-size:100% 3px;color:#fff}.ds-contact__row{display:flex;flex-wrap:wrap;align-items:center;gap:16px 28px;padding-top:24px;border-top:1px solid rgba(230,234,240,.14)}.ds-contact__row a{color:#A2ADBE;text-decoration:none;font-weight:500}.ds-contact__row a:hover{color:#fff}.ds-contact__btn{border:1px solid rgba(230,234,240,.3);border-radius:999px;padding:0 1.1rem;min-height:2.5rem;display:inline-flex;align-items:center;font-size:.9rem;color:#E6EAF0!important;transition:border-color .3s}.ds-contact__btn:hover{border-color:#E6EAF0}.ds-contact a:focus-visible{outline:2px solid #fff;outline-offset:3px;border-radius:6px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Lit Viewport",
+    "overview": "**Creative North Star: \"The Lit Viewport\"**\n\nA calm light lavender sheet carries ink type and almost nothing else. Cut into it are large dark rounded viewports, and everything that moves, glows or proves something lives inside them: a three.js stage where the real work floats as glossy panels, product-tinted showcases, and sample builds in dark windows. The sheet is the page, the viewports are the proof. This is the lusion.co and activetheory.net family the owner chose by name, translated into one engineer's portfolio: immersive and 2026, never a template.\n\nThe type does the shouting. Archivo at weight 800 and stretched wide is set huge and tight, so a section title can occupy a full line and the hero headline is fitted to the exact width of the stage beneath it. Everything else is quiet: one cobalt accent, hairline rules, pill buttons, no cards, no stat rows. Each case has its own composition rather than a repeated template, because the work is different each time.\n\nThe one voice is a developer who ships. AI appears as a tool in the headline, never as the author, and the interface follows suit: real screenshots, real numbers, and invented sample data that is always labelled as such.",
+    "keyCharacteristics": [
+      "Light lavender sheet, dark rounded viewports, one cobalt accent.",
+      "Archivo variable, weight 800, stretched to 112 to 118 percent, tracking never below -0.04em.",
+      "Martian Mono only for code, logs and URLs.",
+      "Pill buttons, magnetic on fine pointers.",
+      "One Lenis smooth scroller wired to GSAP ScrollTrigger.",
+      "Every motion has a complete static state: reduced motion, no JavaScript and WebGL failure all show full content."
+    ],
+    "rules": [
+      {
+        "name": "The One Cobalt Rule",
+        "body": "Cobalt is the only accent on the sheet. Product tints belong to their showcase and sample signals to their window; neither leaks onto the page.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sky On Dark Rule",
+        "body": "On any dark surface, interactive colour is Sky Glow, not cobalt. Cobalt on near-black fails contrast.",
+        "section": "colors"
+      },
+      {
+        "name": "The Sheet Is Quiet Rule",
+        "body": "The lavender sheet holds type and hairlines only. Colour, glow, gradient and depth live inside a viewport.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never Tighter Rule",
+        "body": "Display letter-spacing is -0.04em at the tightest. Nothing goes below that, however large.",
+        "section": "typography"
+      },
+      {
+        "name": "The Fit-To-Stage Rule",
+        "body": "The hero h1 stays on one line and is sized so its width equals the stage below it: font-size is the container width divided by --fit. English \"Any build, with AI.\" is 9.07em wide, so --fit is 9.12 (the width plus 0.05). On phones the headline wraps and --fit-m is its widest wrapped line (default 5.08). Any other headline must set both values inline; the Latvian page does (--fit 12.97, --fit-m 5.69).",
+        "section": "typography"
+      },
+      {
+        "name": "The Mono Is Evidence Rule",
+        "body": "Martian Mono marks things a machine produced: code, logs, URLs. Never use it for labels, eyebrows or decoration.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat Sheet Rule",
+        "body": "Nothing on the sheet casts a shadow except a sample window's ground shadow. Raised things are dark and rounded, not shadowed.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Scrim Only Where Text Sits Rule",
+        "body": "Dark gradients appear inside the viewport only along the bottom (chapter rail) and the left (chapter copy), and fade out when that text is gone.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** keep the sheet #EEF0F6 and type #0C1524, with cobalt #2140FF as the single accent and sky #93A2FF as its stand-in on dark, over a #0A0E14 viewport.",
+      "**Do** set display type in Archivo 800 with stretch 112 to 118 percent and letter-spacing -0.04em at tightest.",
+      "**Do** use Martian Mono only for code, logs and URLs.",
+      "**Do** fit the hero h1 to one line with --fit and --fit-m, and override both inline on any page with a different headline.",
+      "**Do** put the section titles (Work, Sample builds) on a single line above the case names.",
+      "**Do** use pill buttons, magnetic on fine pointers only.",
+      "**Do** put dark content in rounded stages (--r-lg) and tint each product showcase: Meža Birža green, Audia blush, Kettle teal.",
+      "**Do** give each case its own composition: Meža Birža default, Audia mirrored, Kettle stacked with the watch stepping out of its frame.",
+      "**Do** write case proof as one sentence with one inline heavy number that can be verified.",
+      "**Do** run one Lenis scroller wired to GSAP ScrollTrigger, and nothing else that scrolls smoothly.",
+      "**Do** make every motion degrade to complete content: reduced motion removes smooth scroll, pinning and scrubbing; no JavaScript shows the finished page; WebGL failure shows the poster.",
+      "**Do** label every sample build \"Sample data\" and use invented data in them.",
+      "**Do** frame the author as a developer: AI is a tool for speed, and the architecture, review and tests are Guntis's."
+    ],
+    "donts": [
+      "**Don't** use em dashes, eyebrows over headings, arrows or middle-dot lists in visible copy.",
+      "**Don't** list technology as chips or tags. No tech chip lists.",
+      "**Don't** add stat rows, counter grids or number tiles. Proof is one sentence.",
+      "**Don't** claim a number that cannot be linked or counted, or invent prices, years, logos or testimonials.",
+      "**Don't** call Guntis a \"vibecoder\" or write that AI builds the work.",
+      "**Don't** put a sample build on the page without its \"Sample data\" tag.",
+      "**Don't** repeat one case layout three times, or tighten display tracking below -0.04em.",
+      "**Don't** put cobalt text on a dark surface, or shadows, gradients and colour on the bare sheet.",
+      "**Don't** return to graphite and amber, robot or warehouse imagery, or a drafting-sheet look. All were rejected.",
+      "**Don't** wrap Work or Sample builds titles onto two lines on desktop.",
+      "**Don't** run a second smooth scroller."
+    ]
+  }
+}

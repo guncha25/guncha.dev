@@ -1,0 +1,96 @@
+/* world: the hero viewport and the pinned service chapters.
+   Owns .hero, the canvas, and #services while it is staged inside the viewport (html.is-world, set by world.js).
+   Without JS or with reduced motion the viewport shows the poster and #services stays a plain section below. */
+
+.hero{
+  --pad:clamp(10px,1.4vw,20px);
+  --vp-top:calc(var(--nav) + 6px);
+  --vp-h:calc(100vh - var(--vp-top) - var(--pad));
+  --in:clamp(18px,2.6vw,56px);
+  position:relative;display:flex;flex-direction:column;min-height:100vh;
+}
+@supports (height:100svh){
+  .hero{--vp-h:calc(100svh - var(--vp-top) - var(--pad));min-height:100svh}
+}
+/* a strip of sheet under the transparent nav, so the headline never slides beneath the nav links */
+.hero::before{content:"";flex:none;display:block;position:sticky;top:0;height:var(--vp-top);background:var(--sheet);z-index:3}
+
+.hero__head{container-type:inline-size;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:clamp(12px,2.2vh,28px) clamp(24px,4vw,96px);padding:clamp(4px,1.2vh,16px) var(--gutter) clamp(18px,3vh,38px)}
+/* one line, set to the exact width of the viewport below it: "Any build, with AI." is 9.07em wide.
+   Another headline: set --fit to its one-line width in em plus .05, and --fit-m to its widest line when wrapped on a phone. */
+.hero .display{grid-column:1/-1;font-size:8.6vw;font-size:calc(100cqw / var(--fit,9.12));font-weight:800;font-stretch:112%;letter-spacing:-.04em;line-height:.88;white-space:nowrap;text-wrap:nowrap}
+.hero .lede{max-width:40em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+
+.world{flex:1;display:flex;min-height:max(320px,36vh);padding:0 var(--gutter) var(--pad)}
+.world__vp{flex:1;position:relative;overflow:hidden;border-radius:var(--r-lg,28px);background:var(--vp,#0A0E14);isolation:isolate}
+.world__poster{position:absolute;inset:0;width:100%;height:100%;max-width:none;object-fit:cover}
+.world__canvas{display:none}
+
+/* ---------- staged: the viewport pins and the chapters play inside it ---------- */
+.is-world .hero{display:block;min-height:0}
+.is-world .world{display:block;min-height:0;padding-bottom:0;height:calc(var(--vp-h) + var(--chapters,8) * 86vh)}
+.is-world .world__vp{position:sticky;top:var(--vp-top);height:calc(var(--vp-h) - var(--cut,0px))}
+.is-world .world__canvas{display:block;position:absolute;left:0;top:0;width:100%;height:var(--vp-h);opacity:0;transition:opacity .9s linear;touch-action:pan-y}
+.is-world .world__poster{transition:opacity .9s linear,visibility 0s .9s}
+.world__vp.is-live .world__canvas{opacity:1}
+.world__vp.is-live .world__poster{opacity:0;visibility:hidden}
+
+/* scrims only where text sits: the index along the bottom, the chapter copy on the left */
+.is-world .world__vp::before,.is-world .world__vp::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none}
+.is-world .world__vp::before{background:linear-gradient(0deg,rgba(8,11,16,.94),rgba(8,11,16,.8) 70px,rgba(8,11,16,0) min(26%,200px));opacity:0;transition:opacity .5s}
+.is-world .world__vp.is-route::before{opacity:1}
+.is-world .world__vp::after{background:linear-gradient(90deg,rgba(10,14,20,.9),rgba(10,14,20,.72) 26%,rgba(10,14,20,0) 54%);opacity:0;transition:opacity .5s}
+.is-world .world__vp.is-chapter::after{opacity:1}
+
+.is-world .world__vp .services{position:absolute;inset:0;z-index:2;display:block;padding:0;pointer-events:none}
+.is-world .services__title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.is-world .svc{position:absolute;left:var(--in);top:0;bottom:0;width:min(33rem,36%);display:flex;flex-direction:column;justify-content:center;padding-bottom:3rem;color:var(--on-vp)}
+.is-world .svc>*{opacity:0;transform:translateY(24px);transition:opacity .28s,transform .28s}
+.is-world .svc.is-on{pointer-events:auto}
+.is-world .svc.is-on>*{opacity:1;transform:none;transition:opacity .7s var(--ease),transform .9s var(--ease)}
+.is-world .svc.is-on>:nth-child(2){transition-delay:.07s}
+.is-world .svc.is-on>:nth-child(3){transition-delay:.14s}
+.is-world .svc h3{display:block;color:#fff;font-size:clamp(2rem,1rem + 2.3vw,4.2rem);line-height:.98;margin-bottom:1.3rem}
+.is-world .svc h3 .balloon{display:grid;width:2.3rem;height:2.3rem;font-size:.78rem;margin-bottom:1.2rem;background:var(--cobalt);border-color:var(--cobalt);color:#fff}
+.is-world .svc>p{color:#D5DBE6;max-width:31em}
+.is-world .svc .svc__proof{font-size:1rem;color:var(--on-vp-2);border-top-color:var(--vp-line)}
+.is-world .svc__proof a{color:var(--sky)}
+.is-world .svc a:hover{color:#fff}
+.is-world .svc :focus-visible,.world__rail :focus-visible{outline-color:#fff}
+
+/* chapter index: a segmented line along the bottom of the viewport, built by world.js from the headings */
+.world__rail{position:absolute;left:var(--in);right:var(--in);bottom:clamp(12px,2.2vh,24px);z-index:3;display:flex;gap:clamp(6px,.8vw,14px);opacity:0;pointer-events:none;transition:opacity .5s}
+.is-route .world__rail,.world__rail:focus-within{opacity:1;pointer-events:auto}
+/* a hairline that keeps falling: the only scroll hint, gone once the route starts */
+.world__cue{position:absolute;left:50%;bottom:0;z-index:3;width:1px;height:clamp(40px,7vh,64px);overflow:hidden;background:rgba(230,234,240,.2);transition:opacity .4s}
+.world__cue::after{content:"";position:absolute;inset:0;background:#fff;animation:world-cue 2.2s cubic-bezier(.6,0,.2,1) infinite}
+.is-route .world__cue{opacity:0}
+@keyframes world-cue{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
+.world__rail a{flex:1;min-width:0;display:flex;align-items:baseline;gap:.6em;padding-top:.75rem;min-height:2.6rem;border-top:1px solid rgba(230,234,240,.22);color:var(--on-vp-2);font-size:.85rem;font-weight:500;line-height:1.2;text-decoration:none;transition:color .3s,border-color .3s}
+.world__rail a i{font-family:var(--mono);font-style:normal;font-size:.8em}
+.world__rail a span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.world__rail a:hover{color:#fff;border-top-color:rgba(230,234,240,.6)}
+.world__rail a[aria-current]{color:#fff;border-top-color:#fff}
+
+@media (max-width:1180px){
+  .world__rail a span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .world__rail a{justify-content:center}
+}
+@media (max-width:760px){
+  .hero__head{grid-template-columns:minmax(0,1fr);gap:14px;padding-top:8px;padding-bottom:20px}
+  .hero .display{font-size:16.4vw;font-size:calc(100cqw / var(--fit-m,5.08));white-space:normal;text-wrap:balance;line-height:.92}
+  .hero .lede{font-size:1.05rem}
+  .hero .ctas .btn{min-height:2.9rem;padding:0 1.05rem;font-size:.95rem}
+  .is-world .world__vp::after{background:linear-gradient(0deg,rgba(10,14,20,.94) 34%,rgba(10,14,20,.7) 50%,rgba(10,14,20,0) 66%)}
+  .is-world .svc{right:var(--in);width:auto;justify-content:flex-end;padding-bottom:4.4rem}
+  .is-world .svc h3{font-size:1.85rem;margin-bottom:.7rem}
+  .is-world .svc h3 .balloon{display:none}
+  .is-world .svc>p{font-size:1rem;line-height:1.45}
+  .is-world .svc .svc__proof{font-size:1rem;line-height:1.4;margin-top:.8rem;padding-top:.7rem}
+}
+@media (prefers-reduced-motion:reduce){
+  .world__canvas{display:none!important}
+}
+
+@media (max-width:760px){.world__cue{display:none}}

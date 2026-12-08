@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guntis Jakovins | Jebkurš risinājums, ar AI | Programmētājs Rīgā</title>
+<meta name="description" content="Programmētājs Rīgā. Mājaslapas, mobilās lietotnes, čatboti, automatizācija, datu paneļi, drošība un video. Inženierija ir mana, AI palīdz piegādāt ātrāk. mezabirza.lv vadošais izstrādātājs, Audia un Kettle lietotņu autors.">
+<link rel="canonical" href="https://guncha.dev/lv/">
+<link rel="alternate" hreflang="en" href="https://guncha.dev/">
+<link rel="alternate" hreflang="lv" href="https://guncha.dev/lv/">
+<link rel="alternate" hreflang="x-default" href="https://guncha.dev/">
+<meta name="theme-color" content="#ECEEF0">
+<meta name="author" content="Guntis Jakovins">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Guntis Jakovins">
+<meta property="og:title" content="Guntis Jakovins | Jebkurš risinājums, ar AI">
+<meta property="og:description" content="Programmētājs Rīgā. Mājaslapas, mobilās lietotnes, čatboti, automatizācija, datu paneļi, drošība un video, ar AI piegādāti ātrāk.">
+<meta property="og:url" content="https://guncha.dev/lv/">
+<meta property="og:image" content="https://guncha.dev/media/og-lv.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Guntis Jakovins: jebkurš risinājums, ar AI">
+<meta property="og:locale" content="lv_LV">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="profile:first_name" content="Guntis">
+<meta property="profile:last_name" content="Jakovins">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon-96.png" sizes="96x96" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/archivo-latin.woff2?v=2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/media/world-poster.webp" as="image" media="(min-width:761px)">
+<link rel="preload" href="/media/world-poster-m.webp" as="image" media="(max-width:760px)">
+<link rel="stylesheet" href="/assets/site.css?v=19">
+<link rel="stylesheet" href="/assets/examples.css?v=3">
+<link rel="stylesheet" href="/assets/world.css?v=3">
+<script>
+  if (/^#(privacy|terms)$/.test(location.hash)) location.replace('/' + location.hash.slice(1) + '/');
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://guncha.dev/#person",
+      "name": "Guntis Jakovins",
+      "url": "https://guncha.dev/",
+      "image": "https://guncha.dev/media/guntis.jpg",
+      "jobTitle": "Software engineer",
+      "email": "mailto:develop@guncha.dev",
+      "address": {"@type": "PostalAddress", "addressLocality": "Riga", "addressCountry": "LV"},
+      "knowsLanguage": ["lv", "en"],
+      "knowsAbout": ["Web development", "E-commerce", "WordPress", "WooCommerce", "Drupal", "Mobile app development", "Flutter", "iOS", "Android", "AI chatbots", "AI adoption", "Workflow automation", "n8n", "Python", "Dashboards", "PostGIS", "Web application security", "Payment integrations", "Automated testing", "Video production"],
+      "sameAs": ["https://www.linkedin.com/in/guntis-jakovins-71779412a", "https://github.com/guncha25", "https://www.drupal.org/u/guncha25"]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://guncha.dev/#service",
+      "name": "Guntis Jakovins, software engineering",
+      "url": "https://guncha.dev/",
+      "image": "https://guncha.dev/media/og.jpg",
+      "email": "develop@guncha.dev",
+      "founder": {"@id": "https://guncha.dev/#person"},
+      "areaServed": ["LV", "EU", "Worldwide"],
+      "address": {"@type": "PostalAddress", "addressLocality": "Riga", "addressCountry": "LV"},
+      "knowsLanguage": ["lv", "en"],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Services",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Websites and online shops"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Mobile apps for iOS and Android"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "AI assistants and chatbots"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Business automation"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom dashboards"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Security reviews and hardening"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Product and launch video"}}
+        ]
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://guncha.dev/#website",
+      "url": "https://guncha.dev/",
+      "name": "Guntis Jakovins",
+      "inLanguage": ["en", "lv"],
+      "publisher": {"@id": "https://guncha.dev/#person"}
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Pāriet uz saturu</a>
+
+<header class="nav" data-nav>
+  <a class="nav__brand" href="#top" aria-label="Guntis Jakovins, uz sākumu">Guntis Jakovins</a>
+  <nav class="nav__links" aria-label="Sadaļas">
+    <a href="#services">Pakalpojumi</a>
+    <a href="#work">Darbi</a>
+    <a href="#examples">Paraugi</a>
+    <a href="#about">Par mani</a>
+  </nav>
+  <a class="nav__lang" href="/" hreflang="en" lang="en">EN</a>
+  <a class="btn btn--primary btn--sm" href="mailto:develop@guncha.dev">Rakstīt man</a>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="hero__head">
+      <h1 id="hero-h" class="display" style="--fit:12.97;--fit-m:5.69">Jebkurš risinājums, ar AI.</h1>
+      <p class="lede">Esmu Guntis Jakovins, programmētājs Rīgā. Programmatūru projektēju, izstrādāju, testēju un uzturu pats, un ar AI to piegādāju ātrāk.</p>
+      <div class="ctas">
+        <a class="btn btn--primary" href="mailto:develop@guncha.dev"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg>develop@guncha.dev</a>
+        <a class="btn btn--line" href="#work">Skatīt darbus</a>
+      </div>
+    </div>
+    <div class="world" data-world>
+      <div class="world__vp">
+        <picture>
+          <source media="(max-width:760px)" srcset="/media/world-poster-m.webp" width="700" height="814">
+          <img class="world__poster" src="/media/world-poster.webp" width="2680" height="906" alt="" decoding="async" fetchpriority="high">
+        </picture>
+        <canvas class="world__canvas" aria-hidden="true"></canvas>
+      </div>
+    </div>
+  </section>
+
+  <section class="services" id="services" aria-labelledby="svc-h">
+    <h2 id="svc-h" class="services__title">Ko es veidoju</h2>
+    <article class="svc" id="svc-web">
+      <h3>Mājaslapas un e-veikali</h3>
+      <p>Uzņēmumu lapas, interneta veikali, tirdzniecības platformas un klientu portāli. Uz platformas, ko jau izmantojat, vai pēc pasūtījuma, ja nekas gatavs neder.</p>
+      <p class="svc__proof">Darbojas jau tagad: <a href="https://www.mezabirza.lv/">mezabirza.lv</a>, Latvijas meža izsoļu platforma. Tās izstrādi vadu kopš 2020. gada.</p>
+    </article>
+    <article class="svc" id="svc-apps">
+      <h3>Mobilās lietotnes</h3>
+      <p>iPhone, Android, iPad, Apple Watch un CarPlay. Bezsaistes režīms, abonementi, logrīki un publicēšana veikalos ir daļa no darba.</p>
+      <p class="svc__proof">Divas manas lietotnes ir pieejamas abos veikalos: <a href="#audia">Audia</a> un <a href="#kettle">Kettle</a>.</p>
+    </article>
+    <article class="svc" id="svc-ai">
+      <h3>AI asistenti</h3>
+      <p>Čatboti, kas atbild no jūsu pašu dokumentiem un parāda, no kurienes ņemta katra atbilde. AI tajos rīkos, kuros komanda jau strādā.</p>
+      <p class="svc__proof">Lieto mezabirza.lv: AI tulkošana un SEO pārbaudes Drupal redaktorā. <a href="#examples">Veikala asistenta</a> paraugs ir zemāk.</p>
+    </article>
+    <article class="svc" id="svc-auto">
+      <h3>Automatizācija</h3>
+      <p>Pasūtījumi, rēķini, krājumi, pieteikumi un atskaites paši pārvietojas starp sistēmām, ar pārbaudēm, kas aptur kļūdainus datus, pirms tos ierauga klients.</p>
+      <p class="svc__proof">3,05 miljoni meža ierakstu katru nakti tiek sinhronizēti no valsts reģistriem mezabirza.lv vajadzībām.</p>
+    </article>
+    <article class="svc" id="svc-data">
+      <h3>Datu paneļi</h3>
+      <p>Skaitļi, ko pārbaudāt katru rītu, vienā ekrānā, no dzīviem datiem, nevis eksportētām tabulām.</p>
+      <p class="svc__proof"><a href="https://www.mezabirza.lv/lv/koksnes-cenu-tendences-latvija">Tirgus pulss</a> mezabirza.lv, ko baro reāli izsoļu rezultāti.</p>
+    </article>
+    <article class="svc" id="svc-sec">
+      <h3>Drošība</h3>
+      <p>Drošības pārbaudes un stiprināšana jau strādājošām lapām un lietotnēm: atjauninājumi, piekļuves tiesības, pieteikšanās, maksājumi, rezerves kopijas un personas dati atbilstoši VDAR.</p>
+      <p class="svc__proof">mezabirza.lv noraida maksājuma paziņojumu, ja maksājumu pakalpojuma sniedzēja paraksts nesakrīt.</p>
+    </article>
+    <article class="svc" id="svc-video">
+      <h3>Video</h3>
+      <p>Produktu video, lietotņu priekšskatījumi un skaidrojoši video, animēti ar kodu un sagriezti visos izmēros, ko prasa App Store un Google Play.</p>
+      <p class="svc__proof"><a href="#films">Audia un Kettle</a> reklāmas video, veidoti ar šo pašu procesu.</p>
+    </article>
+  </section>
+
+  <section class="work" id="work" aria-labelledby="work-h">
+    <header class="work__head">
+      <h2 id="work-h" class="h2">Darbi</h2>
+      <p class="lede">Mani produkti, kas darbojas un tiek lietoti. Klientu darbi aģentūrām un lieluzņēmumiem ir konfidenciāli.</p>
+    </header>
+
+    <article class="case" id="mezabirza">
+      <div class="case__head">
+        <div>
+          <h3 class="case__name">Meža Birža</h3>
+          <p class="case__role">Tīmekļa platforma, vadošais izstrādātājs kopš 2020. gada</p>
+        </div>
+        <div class="case__body">
+          <p>Latvijas tiešsaistes izsoles mežam un zemei. Īpašnieks izliek īpašumu, pircēji sola, un platforma parūpējas par pārbaudēm, kartēm, rēķiniem un maksājumiem.</p>
+          <p class="case__fact"><b>92%</b> no platformas 3235 komitiem kopš 2020. gada ir mani.</p>
+          <p class="case__links"><a class="btn btn--line btn--sm" href="https://www.mezabirza.lv/">mezabirza.lv</a><a class="btn btn--line btn--sm" href="https://zemesbirza.lv/">zemesbirza.lv</a></p>
+        </div>
+      </div>
+      <div class="showcase showcase--mb">
+        <figure class="browser sc-1" data-speed="-4"><div class="browser__bar"><span class="browser__url">mezabirza.lv/lv/cirsmu-izsoles</span></div><img src="/media/shots/mb-cards.webp" width="2400" height="1500" alt="Meža Biržas izsoļu saraksts ar kopsummām, reģionu filtriem un aktīvām izsolēm" loading="lazy" decoding="async"></figure>
+        <figure class="browser sc-2" data-speed="6"><div class="browser__bar"><span class="browser__url">mezabirza.lv/lv/koksnes-cenu-tendences-latvija</span></div><img src="/media/shots/mb-chart.webp" width="2400" height="1500" alt="Kokmateriālu cenu grafiks ar gada vidējām cenām pa sortimentiem" loading="lazy" decoding="async"></figure>
+        <figure class="browser sc-3" data-speed="10"><div class="browser__bar"><span class="browser__url">mezabirza.lv</span></div><img src="/media/shots/mb-map.webp" width="1720" height="1180" alt="Neseno izsoļu vietu karte Latvijā" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="case" id="audia">
+      <div class="case__head">
+        <div>
+          <h3 class="case__name"><img class="case__icon" src="/media/audia-icon.webp" width="56" height="56" alt="">Audia</h3>
+          <p class="case__role">Mana lietotne iPhone, iPad un Android ierīcēm</p>
+        </div>
+        <div class="case__body">
+          <p>Bezsaistes atskaņotājs audiogrāmatām, kas jums jau pieder. Tas izveido subtitrus tieši telefonā un tulko tos bez interneta.</p>
+          <p class="case__fact"><b>1420</b> automātiskie testi un nekāda servera: runas pārvēršana tekstā un tulkošana notiek telefonā.</p>
+          <p class="case__links"><a class="btn btn--line btn--sm" href="https://apps.apple.com/app/id6782399876">App Store</a><a class="btn btn--line btn--sm" href="https://play.google.com/store/apps/details?id=dev.guncha.audiobook_player_offline">Google Play</a><a class="btn btn--line btn--sm" href="https://audiabook.app/">audiabook.app</a></p>
+        </div>
+      </div>
+      <div class="showcase showcase--audia">
+        <figure class="tablet sc-1" data-speed="-3"><img src="/media/shots/audia-l-ipad-library.webp" width="2000" height="1500" alt="Audia uz iPad: bibliotēka ar grāmatu vākiem un Meditations nodaļu saraksts" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-2" data-speed="8"><img src="/media/shots/audia-l-player.webp" width="900" height="1955" alt="Audia atskaņotājs ar subtitriem, iztulkotiem spāniski" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-3" data-speed="4"><img src="/media/shots/audia-l-read_along.webp" width="900" height="1955" alt="Audia lasīšanas režīms ar izceltu pašreizējo teikumu" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="case" id="kettle">
+      <div class="case__head">
+        <div>
+          <h3 class="case__name"><img class="case__icon" src="/media/kettle-icon.webp" width="56" height="56" alt="">Kettle</h3>
+          <p class="case__role">Mana lietotne iPhone, Apple Watch, Android un Wear OS ierīcēm</p>
+        </div>
+        <div class="case__body">
+          <p>Atgādinājumi, kas zvana, līdz nospiežat Gatavs. Pēc laika vai pēc vietas, jūsu izvēlētās krāsās.</p>
+          <p class="case__fact"><b>983</b> automātiskie testi iPhone, Apple Watch, Android un Wear OS ierīcēm.</p>
+          <p class="case__links"><a class="btn btn--line btn--sm" href="https://apps.apple.com/app/id6826871006">App Store</a><a class="btn btn--line btn--sm" href="https://play.google.com/store/apps/details?id=dev.guncha.kettle">Google Play</a><a class="btn btn--line btn--sm" href="https://kettle-reminder.app/">kettle-reminder.app</a></p>
+        </div>
+      </div>
+      <div class="showcase-wrap">
+      <div class="showcase showcase--kettle">
+        <figure class="tablet tablet--port sc-1" data-speed="-3"><img src="/media/shots/kettle-ipad-map.webp" width="1500" height="2000" alt="Kettle uz iPad: vietas atgādinājums ar ģeozonu kartē" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-2" data-speed="3"><img src="/media/shots/kettle-today.webp" width="900" height="1957" alt="Kettle šodienas skats zilganzaļā tēmā" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-3" data-speed="7"><img src="/media/shots/kettle-look2.webp" width="900" height="1957" alt="Kettle tumši violetā tēmā" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-4" data-speed="11"><img src="/media/shots/kettle-look4.webp" width="900" height="1957" alt="Kettle tumši oranžā tēmā" loading="lazy" decoding="async"></figure>
+        <figure class="phone sc-5" data-speed="5"><img src="/media/shots/kettle-look5.webp" width="900" height="1957" alt="Kettle rozā tēmā" loading="lazy" decoding="async"></figure>
+      </div>
+        <figure class="watch sc-6" data-speed="14"><img src="/media/shots/kettle-watch.webp" width="416" height="496" alt="Kettle uz Apple Watch" loading="lazy" decoding="async"></figure>
+      </div>
+    </article>
+
+    <article class="case" id="films">
+      <div class="case__head">
+        <div>
+          <h3 class="case__name">Reklāmas video</h3>
+          <p class="case__role">Video manām lietotnēm</p>
+        </div>
+        <div class="case__body">
+          <p>Scenārijs, animācija un renderēšana ar kodu, pēc tam visi izmēri, ko prasa App Store un Google Play. Tas pats process der arī jūsu produktam.</p>
+        </div>
+      </div>
+      <div class="showcase showcase--films">
+        <figure class="film"><video data-film muted loop playsinline preload="none" poster="/media/video/audia-promo.webp?v=2" width="1920" height="1080" aria-label="Audia reklāmas video, 32 sekundes, bez skaņas"><source src="/media/video/audia-promo.mp4#t=6" type="video/mp4"></video><figcaption>Audia, 32 s</figcaption></figure>
+        <figure class="film"><video data-film muted loop playsinline preload="none" poster="/media/video/kettle-promo.webp" width="1920" height="1080" aria-label="Kettle reklāmas video, 28 sekundes, bez skaņas"><source src="/media/video/kettle-promo.mp4" type="video/mp4"></video><figcaption>Kettle, 28 s</figcaption></figure>
+      </div>
+    </article>
+  </section>
+
+  <!--EXAMPLES-->
+<section class="examples" id="examples" aria-labelledby="ex-h">
+  <svg class="xb-defs" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="xi-branch" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M2 5.25732C2 3.45835 3.567 2 5.5 2C7.433 2 9 3.45835 9 5.25732C9 7.04219 7.88292 9.12497 6.14003 9.86978C5.73374 10.0434 5.26626 10.0434 4.85997 9.86978C3.11708 9.12497 2 7.04219 2 5.25732Z"/><path d="M15 17.2573C15 15.4584 16.567 14 18.5 14C20.433 14 22 15.4584 22 17.2573C22 19.0422 20.8829 21.125 19.14 21.8698C18.7337 22.0434 18.2663 22.0434 17.86 21.8698C16.1171 21.125 15 19.0422 15 17.2573Z"/><path stroke-linejoin="round" d="M18.5 17.5H18.509"/><path stroke-linejoin="round" d="M5.49023 5.5H5.49923"/><path stroke-linejoin="round" d="M11.9997 5H16.1316C18.1325 5 18.8934 7.61309 17.2054 8.68732L6.7941 15.3127C5.10602 16.3869 5.86695 19 7.86784 19H11.9997M10.4997 20.5L11.9997 19L10.4997 17.5"/></g></symbol><symbol id="xi-sheets" viewBox="0 0 24 24"><path fill="currentColor" d="M11.318 12.545H7.91v-1.909h3.41v1.91zM14.728 0v6h6zm1.363 10.636h-3.41v1.91h3.41zm0 3.273h-3.41v1.91h3.41zM20.727 6.5v15.864c0 .904-.732 1.636-1.636 1.636H4.909a1.636 1.636 0 0 1-1.636-1.636V1.636C3.273.732 4.005 0 4.909 0h9.318v6.5zm-3.273 2.773H6.545v7.909h10.91v-7.91zm-6.136 4.636H7.91v1.91h3.41v-1.91z"/></symbol><symbol id="xi-search" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="11.5" cy="11.5" r="9.5"/><path d="M18.2168 18.2178L21.9994 22.0004"/></g></symbol><symbol id="xi-user" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="9" r="3"/><circle cx="12" cy="12" r="10"/><path d="M17.9696 20C17.8105 17.1085 16.9252 15 12.0004 15C7.0757 15 6.1904 17.1085 6.03125 20"/></g></symbol><symbol id="xi-cal" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><path d="M10 21.75H14C17.7712 21.75 19.6569 21.75 20.8284 20.5784C22 19.4069 22 17.5212 22 13.75V11.75C22 7.97876 22 6.09315 20.8284 4.92157C19.6569 3.75 17.7712 3.75 14 3.75H10C6.22876 3.75 4.34315 3.75 3.17157 4.92157C2 6.09315 2 7.97876 2 11.75V13.75C2 17.5212 2 19.4069 3.17157 20.5784C4.34315 21.75 6.22876 21.75 10 21.75Z"/><path d="M2.03516 8.75H21.965"/><path stroke-linejoin="round" d="M17 12.75H17.0001"/><path stroke-linejoin="round" d="M12 12.75H12.0001"/><path stroke-linejoin="round" d="M7 12.75H7.0001"/><path stroke-linejoin="round" d="M17 16.7734H17.0001"/><path stroke-linejoin="round" d="M12 16.7734H12.0001"/><path stroke-linejoin="round" d="M7 16.7734H7.0001"/><path d="M7 3.78496V2.25"/><path d="M17 3.78496V2.25"/></g></symbol><symbol id="xi-send" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 20L12 4M6 10L12 4L18 10"/></symbol><symbol id="xi-x" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M14.5 9.50002L12 12M12 12L9.5 14.5M12 12L9.49998 9.5M12 12L14.5 14.5"/></g></symbol><symbol id="xi-clock" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path stroke-linejoin="round" d="M12 8V12L14.5 14.5"/></g></symbol><symbol id="xi-down" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M6 6L18 18M9 18L18 18L18 9"/></symbol></svg>
+  <header class="examples__head">
+    <h2 id="ex-h" class="h2">Paraugdarbi</h2>
+    <p class="lede">Veidoti šai lapai ar izdomātiem datiem. Klientu sistēmas paliek privātas.</p>
+  </header>
+
+<article class="xb" data-xb="flow">
+  <div class="xb__pin"><div class="xb__unit">
+    <header class="xb__cap"><h3>Darba plūsmas automatizācija</h3><p>Katram jaunam veikala pasūtījumam tiek rezervēta prece un nosūtīts rēķins, ar atkārtotu mēģinājumu un žurnāla ierakstu katram solim.</p></header>
+    <div class="xb__stage"><div class="xb__win">
+      <div class="xb__bar" aria-hidden="true"><span class="xb__url"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg>flows.lumen-supply.example/workflow/order-to-invoice</span></div>
+      <div class="xb__app wf" role="group" aria-label="Parauga darba plūsmas redaktors ar plūsmu no pasūtījuma līdz rēķinam pēc veiksmīgas izpildes">
+        <div class="wf-top">
+          <div class="wf-top__l"><span class="wf-logo"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg></span><span class="wf-crumb">Lumen Supply<i>/</i><b>Order to invoice</b></span><span class="xb-tag">Parauga dati</span></div>
+          <div class="wf-tabs" aria-hidden="true"><span class="is-on">Editor</span><span>Executions<i>1,284</i></span><span>Tests<i>14 passing</i></span></div>
+          <div class="wf-top__r"><span class="wf-status" data-wf-status><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Succeeded in 4.1 s</span></span><span class="wf-toggle"><i aria-hidden="true"></i>Active</span></div>
+        </div>
+        <div class="wf-main">
+          <div class="wf-canvas" data-run>
+            <div class="wf-graph">
+              <svg class="wf-wires wf-wires--h" viewBox="0 0 84 27.2" preserveAspectRatio="none" aria-hidden="true"><g data-to="if"><path class="wf-wire" d="M14 13.6C16.25 13.6 16.25 13.6 18.5 13.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M14 13.6C16.25 13.6 16.25 13.6 18.5 13.6"/></g><g data-to="reserve"><path class="wf-wire" d="M31 12.76C33.25 12.76 33.25 3.6 35.5 3.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M31 12.76C33.25 12.76 33.25 3.6 35.5 3.6"/></g><g data-to="invoice"><path class="wf-wire" d="M48 3.6C50.25 3.6 50.25 3.6 52.5 3.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M48 3.6C50.25 3.6 50.25 3.6 52.5 3.6"/></g><g data-to="email"><path class="wf-wire" d="M65 3.6C67.25 3.6 67.25 3.6 69.5 3.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M65 3.6C67.25 3.6 67.25 3.6 69.5 3.6"/></g><g data-to="sheet"><path class="wf-wire" d="M65 3.6C67.25 3.6 67.25 13.6 69.5 13.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M65 3.6C67.25 3.6 67.25 13.6 69.5 13.6"/></g><g data-to="draft"><path class="wf-wire" d="M31 14.44C33.25 14.44 33.25 23.6 35.5 23.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M31 14.44C33.25 14.44 33.25 23.6 35.5 23.6"/></g><g data-to="slack"><path class="wf-wire" d="M48 23.6C50.25 23.6 50.25 23.6 52.5 23.6"/><path class="wf-wire wf-wire--on" pathLength="1" d="M48 23.6C50.25 23.6 50.25 23.6 52.5 23.6"/></g></svg>
+              <svg class="wf-wires wf-wires--v" viewBox="0 0 26 35.6" preserveAspectRatio="none" aria-hidden="true"><g data-to="if"><path class="wf-wire" d="M13 5.1C13 6.3 13 6.3 13 7.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M13 5.1C13 6.3 13 6.3 13 7.5"/></g><g data-to="reserve"><path class="wf-wire" d="M10 12.1C10 14.3 6.5 14.3 6.5 16.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M10 12.1C10 14.3 6.5 14.3 6.5 16.5"/></g><g data-to="invoice"><path class="wf-wire" d="M6.5 21.1C6.5 22.3 6.5 22.3 6.5 23.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M6.5 21.1C6.5 22.3 6.5 22.3 6.5 23.5"/></g><g data-to="email"><path class="wf-wire" d="M6.5 28.1C6.5 29.3 6.5 29.3 6.5 30.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M6.5 28.1C6.5 29.3 6.5 29.3 6.5 30.5"/></g><g data-to="sheet"><path class="wf-wire" d="M6.5 28.1C6.5 29.3 19.5 29.3 19.5 30.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M6.5 28.1C6.5 29.3 19.5 29.3 19.5 30.5"/></g><g data-to="draft"><path class="wf-wire" d="M16 12.1C16 14.3 19.5 14.3 19.5 16.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M16 12.1C16 14.3 19.5 14.3 19.5 16.5"/></g><g data-to="slack"><path class="wf-wire" d="M19.5 21.1C19.5 22.3 19.5 22.3 19.5 23.5"/><path class="wf-wire wf-wire--on" pathLength="1" d="M19.5 21.1C19.5 22.3 19.5 22.3 19.5 23.5"/></g></svg>
+              <ol class="wf-nodes">
+                <li class="wf-node wf-node--trigger" data-n="trigger" data-tone="woo" style="--x:1.5;--y:11.5;--mx:7;--my:0.5"><svg class="ic wf-bolt" aria-hidden="true"><use href="/assets/icons.svg#i-bolt"/></svg><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-woo"/></svg></span><b>New order</b><small>WooCommerce</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--if" data-n="if" style="--x:18.5;--y:11.5;--mx:7;--my:7.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="#xi-branch"/></svg></span><b>In stock?</b><small>Per line</small><i class="wf-port wf-port--t"></i><i class="wf-port wf-port--f"></i><span class="wf-plabel wf-plabel--t">true</span><span class="wf-plabel wf-plabel--f">false</span><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--reserve" data-n="reserve" style="--x:35.5;--y:1.5;--mx:0.5;--my:16.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-box"/></svg></span><b>Reserve stock</b><small>Warehouse API</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--invoice is-sel" data-n="invoice" style="--x:52.5;--y:1.5;--mx:0.5;--my:23.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-doc"/></svg></span><b>Create invoice</b><small>Accounting API</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--email" data-n="email" style="--x:69.5;--y:1.5;--mx:0.5;--my:30.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-mail"/></svg></span><b>Email customer</b><small>Invoice as PDF</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--sheet" data-n="sheet" data-tone="sheets" style="--x:69.5;--y:11.5;--mx:13.5;--my:30.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="#xi-sheets"/></svg></span><b>Update sheet</b><small>Google Sheets</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--draft" data-n="draft" data-tone="llm" style="--x:35.5;--y:21.5;--mx:13.5;--my:16.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-pen"/></svg></span><b>Draft reply</b><small>Language model</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+                <li class="wf-node wf-node--slack" data-n="slack" style="--x:52.5;--y:21.5;--mx:13.5;--my:23.5"><span class="wf-node__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-slack"/></svg></span><b>Post to Slack</b><small>#purchasing</small><svg class="ic wf-node__ok" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              </ol>
+              <span class="wf-count" data-to="if" style="--x:16.25;--y:13.6;--mx:13;--my:6.3">3 items</span><span class="wf-count" data-to="reserve" style="--x:33.25;--y:8.18;--mx:8.25;--my:14.3">2 items</span><span class="wf-count" data-to="invoice" style="--x:50.25;--y:3.6;--mx:6.5;--my:22.3">2 items</span><span class="wf-count" data-to="email" style="--x:67.25;--y:3.6;--mx:6.5;--my:29.3">1 item</span><span class="wf-count" data-to="sheet" style="--x:67.25;--y:8.6;--mx:13;--my:29.3">1 item</span><span class="wf-count" data-to="draft" style="--x:33.25;--y:19.02;--mx:17.75;--my:14.3">1 item</span><span class="wf-count" data-to="slack" style="--x:50.25;--y:23.6;--mx:19.5;--my:22.3">1 item</span>
+            </div>
+            <div class="wf-zoom" aria-hidden="true"><span>−</span><span>100%</span><span>+</span></div>
+          </div>
+          <div class="wf-out">
+            <div class="wf-out__head"><b data-wf-name>Create invoice</b><span data-wf-count>1 item</span></div>
+            <div class="wf-out__tabs" aria-hidden="true"><span class="is-on">Output</span><span>Input</span><span>Settings</span></div>
+            <pre class="wf-json" data-out="trigger" data-name="New order" data-count="3 items" hidden>[
+  {
+    <span class="k">"order_id"</span>: <span class="n">10482</span>,
+    <span class="k">"line"</span>: <span class="n">1</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-PT-4866"</span>,
+    <span class="k">"qty"</span>: <span class="n">4</span>,
+    <span class="k">"unit_price"</span>: <span class="n">46.80</span>
+  },
+  {
+    <span class="k">"order_id"</span>: <span class="n">10482</span>,
+    <span class="k">"line"</span>: <span class="n">2</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-CT-4030"</span>,
+    <span class="k">"qty"</span>: <span class="n">160</span>,
+    <span class="k">"unit_price"</span>: <span class="n">1.41</span>
+  },
+  {
+    <span class="k">"order_id"</span>: <span class="n">10482</span>,
+    <span class="k">"line"</span>: <span class="n">3</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-MB-2535"</span>,
+    <span class="k">"qty"</span>: <span class="n">500</span>,
+    <span class="k">"unit_price"</span>: <span class="n">0.12</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="if" data-name="In stock?" data-count="2 items" hidden>[
+  {
+    <span class="k">"line"</span>: <span class="n">1</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-PT-4866"</span>,
+    <span class="k">"qty"</span>: <span class="n">4</span>,
+    <span class="k">"available"</span>: <span class="n">312</span>,
+    <span class="k">"in_stock"</span>: <span class="b">true</span>
+  },
+  {
+    <span class="k">"line"</span>: <span class="n">2</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-CT-4030"</span>,
+    <span class="k">"qty"</span>: <span class="n">160</span>,
+    <span class="k">"available"</span>: <span class="n">1310</span>,
+    <span class="k">"in_stock"</span>: <span class="b">true</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="reserve" data-name="Reserve stock" data-count="2 items" hidden>[
+  {
+    <span class="k">"reservation_id"</span>: <span class="s">"RSV-88214"</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-PT-4866"</span>,
+    <span class="k">"qty"</span>: <span class="n">4</span>,
+    <span class="k">"warehouse"</span>: <span class="s">"RIX-1"</span>,
+    <span class="k">"bin"</span>: <span class="s">"A-14-03"</span>,
+    <span class="k">"expires"</span>: <span class="s">"2026-11-19T14:02:07Z"</span>
+  },
+  {
+    <span class="k">"reservation_id"</span>: <span class="s">"RSV-88215"</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-CT-4030"</span>,
+    <span class="k">"qty"</span>: <span class="n">160</span>,
+    <span class="k">"warehouse"</span>: <span class="s">"RIX-1"</span>,
+    <span class="k">"bin"</span>: <span class="s">"C-02-11"</span>,
+    <span class="k">"expires"</span>: <span class="s">"2026-11-19T14:02:07Z"</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="invoice" data-name="Create invoice" data-count="1 item">[
+  {
+    <span class="k">"invoice_id"</span>: <span class="s">"INV-2026-11873"</span>,
+    <span class="k">"order_id"</span>: <span class="n">10482</span>,
+    <span class="k">"customer_id"</span>: <span class="s">"C-20417"</span>,
+    <span class="k">"issued"</span>: <span class="s">"2026-11-16"</span>,
+    <span class="k">"due"</span>: <span class="s">"2026-11-30"</span>,
+    <span class="k">"lines"</span>: [
+      {
+        <span class="k">"sku"</span>: <span class="s">"LS-PT-4866"</span>,
+        <span class="k">"qty"</span>: <span class="n">4</span>,
+        <span class="k">"net"</span>: <span class="n">187.20</span>
+      },
+      {
+        <span class="k">"sku"</span>: <span class="s">"LS-CT-4030"</span>,
+        <span class="k">"qty"</span>: <span class="n">160</span>,
+        <span class="k">"net"</span>: <span class="n">225.60</span>
+      }
+    ],
+    <span class="k">"net"</span>: <span class="n">412.80</span>,
+    <span class="k">"vat_rate"</span>: <span class="n">0.21</span>,
+    <span class="k">"vat"</span>: <span class="n">86.69</span>,
+    <span class="k">"total"</span>: <span class="n">499.49</span>,
+    <span class="k">"currency"</span>: <span class="s">"EUR"</span>,
+    <span class="k">"attempts"</span>: <span class="n">2</span>,
+    <span class="k">"status"</span>: <span class="s">"sent"</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="email" data-name="Email customer" data-count="1 item" hidden>[
+  {
+    <span class="k">"to"</span>: <span class="s">"orders@kafekrasts.example"</span>,
+    <span class="k">"subject"</span>: <span class="s">"Invoice INV-2026-11873"</span>,
+    <span class="k">"attachments"</span>: [
+      <span class="s">"INV-2026-11873.pdf"</span>
+    ],
+    <span class="k">"template"</span>: <span class="s">"invoice-lv"</span>,
+    <span class="k">"accepted"</span>: <span class="b">true</span>,
+    <span class="k">"smtp_code"</span>: <span class="n">250</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="sheet" data-name="Update sheet" data-count="1 item" hidden>[
+  {
+    <span class="k">"spreadsheet"</span>: <span class="s">"Orders 2026"</span>,
+    <span class="k">"sheet"</span>: <span class="s">"November"</span>,
+    <span class="k">"row"</span>: <span class="n">1285</span>,
+    <span class="k">"values"</span>: [
+      <span class="s">"2026-11-16"</span>,
+      <span class="n">10482</span>,
+      <span class="s">"C-20417"</span>,
+      <span class="n">412.80</span>,
+      <span class="s">"INV-2026-11873"</span>
+    ],
+    <span class="k">"updated_cells"</span>: <span class="n">5</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="draft" data-name="Draft reply" data-count="1 item" hidden>[
+  {
+    <span class="k">"line"</span>: <span class="n">3</span>,
+    <span class="k">"sku"</span>: <span class="s">"LS-MB-2535"</span>,
+    <span class="k">"qty"</span>: <span class="n">500</span>,
+    <span class="k">"restock_date"</span>: <span class="s">"2026-12-04"</span>,
+    <span class="k">"reply"</span>: <span class="s">"Hello. The 500 mailer bags
+      are on back order and arrive
+      on 4 December. We will ship
+      them the same day."</span>,
+    <span class="k">"facts_checked"</span>: <span class="b">true</span>,
+    <span class="k">"needs_review"</span>: <span class="b">true</span>
+  }
+]</pre>
+            <pre class="wf-json" data-out="slack" data-name="Post to Slack" data-count="1 item" hidden>[
+  {
+    <span class="k">"ok"</span>: <span class="b">true</span>,
+    <span class="k">"channel"</span>: <span class="s">"#purchasing"</span>,
+    <span class="k">"ts"</span>: <span class="s">"1794830531.000200"</span>,
+    <span class="k">"text"</span>: <span class="s">"Back order on 10482:
+      500 x LS-MB-2535. Reply is
+      drafted, please review."</span>,
+    <span class="k">"buttons"</span>: [
+      <span class="s">"Approve and send"</span>,
+      <span class="s">"Edit"</span>
+    ]
+  }
+]</pre>
+          </div>
+          <div class="wf-log">
+            <div class="wf-log__head"><b>Execution log</b><span>Run 1,284</span><span>16 Nov 2026</span><span class="wf-log__sum">1 retry, 0 errors</span></div>
+            <div class="wf-log__box"><ol>
+              <li><time>14:02:07.112</time><b>New order</b><span>Order 10482 with 3 lines, payload valid</span><i>12 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:07.131</time><b>In stock?</b><span>2 lines in stock, 1 on back order</span><i>4 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:07.449</time><b>Reserve stock</b><span>POST /v2/reservations 201, 2 lines held</span><i>314 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:08.286</time><b>Create invoice</b><span>503 on first try, INV-2026-11873 created on retry</span><i>832 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:08.902</time><b>Email customer</b><span>Invoice sent to orders@kafekrasts.example</span><i>611 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:09.115</time><b>Update sheet</b><span>Row 1285 added to Orders 2026</span><i>208 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:10.948</time><b>Draft reply</b><span>46-word reply drafted, dates checked against stock data</span><i>1.83 s</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:11.190</time><b>Post to Slack</b><span>Sent to #purchasing for review</span><i>237 ms</i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+              <li><time>14:02:11.212</time><b>Workflow</b><span>Succeeded in 4.1 s with 1 retry</span><i></i><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg></li>
+            </ol></div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </div></div>
+</article>
+
+<article class="xb" data-xb="dash">
+  <header class="xb__cap"><h3>Pārdošanas panelis</h3><p>Visu kanālu pārdošana vienā lapā, katrā sinhronizācijā salīdzināta ar grāmatvedības virsgrāmatu.</p></header>
+  <div class="xb__stage"><div class="xb__win">
+    <div class="xb__bar" aria-hidden="true"><span class="xb__url"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg>reports.lumen-supply.example/sales</span></div>
+    <div class="xb__app dash" role="group" aria-label="Parauga pārdošanas panelis, 2026. gada novembris">
+      <div class="dash-top">
+        <span class="dash-brand">Lumen Supply</span>
+        <span class="dash-nav" aria-hidden="true"><span class="is-on">Sales</span><span>Orders</span><span>Stock</span><span>Customers</span></span>
+        <span class="xb-tag">Parauga dati</span>
+        <span class="dash-sync"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Totals match the ledger, synced 2 min ago</span>
+        <span class="dash-range"><svg class="ic" aria-hidden="true"><use href="#xi-cal"/></svg>November 2026<i>vs October</i></span>
+      </div>
+      <div class="dash-kpis">
+        <div class="dash-kpi dash-kpi--hero"><span class="dash-kpi__l">Revenue</span><b class="dash-kpi__v" data-count>€184,920</b><span class="dash-delta"><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-arrow"/></svg>Up 12.4%</b>from €164,520 in October</span></div>
+        <div class="dash-kpi"><span class="dash-kpi__l">Orders</span><b class="dash-kpi__v" data-count>1,284</b><span class="dash-delta"><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-arrow"/></svg>Up 8.1%</b>from 1,188</span></div>
+        <div class="dash-kpi"><span class="dash-kpi__l">Average order</span><b class="dash-kpi__v" data-count>€144</b><span class="dash-delta"><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-arrow"/></svg>Up 4.0%</b>from €138</span></div>
+        <div class="dash-kpi"><span class="dash-kpi__l">Returning customers</span><b class="dash-kpi__v" data-count>38%</b><span class="dash-delta"><b><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-arrow"/></svg>Up 2 points</b>from 36%</span></div>
+      </div>
+      <div class="dash-grid">
+        <div class="dash-panel dash-rev">
+          <div class="dash-panel__h"><b>Revenue per day</b><span class="dash-legend"><span><i></i>November</span><span><i class="is-prev"></i>October</span></span></div>
+          <div class="dash-chart" tabindex="0" role="img" aria-label="Dienas ieņēmumu līniju grafiks. 2026. gada novembrī no aptuveni 1600 € svētdienās līdz 9800 € darbdienās, ar maksimumu 11 240 € piektdien, 27. novembrī. Oktobrī lielākajā daļā dienu ieņēmumi ir zemāki." data-cur="1640,7120,7680,7150,7960,6890,2310,1720,7460,8110,7640,7720,7180,2480,1590,8040,8390,3120,7630,7260,2650,1980,8570,9040,8820,9460,11240,3410,2240,8420" data-prev="6480,6120,1870,1540,6710,7240,6950,7380,6260,2040,1610,6890,7420,7160,7610,6540,2190,1480,7020,7530,6880,7340,6410,2260,1720,7180,7690,7050,7460,6620" data-max="12000">
+            <div class="dash-y" aria-hidden="true"><span style="--v:0">€0</span><span style="--v:0.3333333333333333">€4K</span><span style="--v:0.6666666666666666">€8K</span><span style="--v:1">€12K</span></div>
+            <div class="dash-plot">
+              <svg viewBox="0 0 29 12000" preserveAspectRatio="none" aria-hidden="true">
+                <path class="dash-gl" d="M0 8000H29"/><path class="dash-gl" d="M0 4000H29"/><path class="dash-gl" d="M0 0H29"/><path class="dash-gl dash-gl--base" d="M0 12000H29"/>
+                <g class="dash-series"><path class="dash-line dash-line--prev" d="M0 5520L1 5880L2 10130L3 10460L4 5290L5 4760L6 5050L7 4620L8 5740L9 9960L10 10390L11 5110L12 4580L13 4840L14 4390L15 5460L16 9810L17 10520L18 4980L19 4470L20 5120L21 4660L22 5590L23 9740L24 10280L25 4820L26 4310L27 4950L28 4540L29 5380"/><path class="dash-area" d="M0 10360L1 4880L2 4320L3 4850L4 4040L5 5110L6 9690L7 10280L8 4540L9 3890L10 4360L11 4280L12 4820L13 9520L14 10410L15 3960L16 3610L17 8880L18 4370L19 4740L20 9350L21 10020L22 3430L23 2960L24 3180L25 2540L26 760L27 8590L28 9760L29 3580V12000H0Z"/><path class="dash-line" d="M0 10360L1 4880L2 4320L3 4850L4 4040L5 5110L6 9690L7 10280L8 4540L9 3890L10 4360L11 4280L12 4820L13 9520L14 10410L15 3960L16 3610L17 8880L18 4370L19 4740L20 9350L21 10020L22 3430L23 2960L24 3180L25 2540L26 760L27 8590L28 9760L29 3580"/></g>
+              </svg>
+              <span class="dash-dot" style="--i:26;--v:0.9366666666666666" aria-hidden="true"></span>
+              <span class="dash-note" style="--i:26;--v:0.9366666666666666" aria-hidden="true">Black Friday, €11,240</span>
+            </div>
+            <div class="dash-x" aria-hidden="true"><span style="--i:0">1 Nov</span><span style="--i:7">8 Nov</span><span style="--i:14">15 Nov</span><span style="--i:21">22 Nov</span><span style="--i:28">29 Nov</span></div>
+          </div>
+        </div>
+        <div class="dash-panel dash-chan">
+          <div class="dash-panel__h"><b>Revenue by channel</b></div>
+          <ul class="dash-bars">
+            <li><span class="dash-bars__n">Web shop<small>877 orders, €96 average</small></span><span class="dash-bars__t"><i style="--v:1"></i><b>€84,180</b></span></li>
+            <li><span class="dash-bars__n">B2B portal<small>149 orders, €411 average</small></span><span class="dash-bars__t"><i style="--v:0.73"></i><b>€61,240</b></span></li>
+            <li><span class="dash-bars__n">Marketplace<small>213 orders, €128 average</small></span><span class="dash-bars__t"><i style="--v:0.32"></i><b>€27,300</b></span></li>
+            <li><span class="dash-bars__n">Phone orders<small>45 orders, €271 average</small></span><span class="dash-bars__t"><i style="--v:0.14"></i><b>€12,200</b></span></li>
+          </ul>
+        </div>
+        <div class="dash-panel dash-prod">
+          <div class="dash-panel__h"><b>Top products</b><span>By revenue this month</span></div>
+          <table class="dash-table">
+            <thead><tr><th scope="col">Product</th><th scope="col" class="dash-c-sku">SKU</th><th scope="col" class="num dash-c-units">Units</th><th scope="col" class="num">Revenue</th><th scope="col" class="num dash-c-delta">vs October</th><th scope="col" class="num dash-c-spark">Last 30 days</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Shipping carton 400 × 300 × 200 mm</th><td class="dash-c-sku"><code>LS-CT-4030</code></td><td class="num dash-c-units">22,400</td><td class="num">€31,584</td><td class="num dash-c-delta">+14.2%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 4.58L1 4.2L2 4.15L3 4.63L4 4.57L5 4.16L6 4.07L7 4.13L8 4.25L9 3.88L10 3.81L11 3.8L12 3.71L13 3.83L14 4.23L15 4.03L16 3.72L17 3.71L18 3.51L19 3.45L20 3.36L21 2.65L22 2.25L23 1.69L24 1.35L25 1.44L26 0.67L27 0.6L28 0.5L29 0.77"/></svg></td></tr>
+              <tr><th scope="row">Stretch film 500 mm, 23 µm</th><td class="dash-c-sku"><code>LS-SF-5023</code></td><td class="num dash-c-units">3,180</td><td class="num">€24,486</td><td class="num dash-c-delta">+6.8%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 1.95L1 1.51L2 1.2L3 1.93L4 1.99L5 2.2L6 2.31L7 2.54L8 2.99L9 3.48L10 3.43L11 3.38L12 3.04L13 2.83L14 3.36L15 2.77L16 2.24L17 2.31L18 2.23L19 2.35L20 2.49L21 1.15L22 1.09L23 0.82L24 0.56L25 0.5L26 0.56L27 0.59L28 1.69L29 2.51"/></svg></td></tr>
+              <tr><th scope="row">Packing tape 48 mm × 66 m, clear</th><td class="dash-c-sku"><code>LS-PT-4866</code></td><td class="num dash-c-units">412</td><td class="num">€17,180</td><td class="num dash-c-delta">+21.5%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 5.79L1 5.5L2 5.28L3 5.72L4 5.68L5 5.56L6 5.16L7 4.84L8 4.57L9 4.49L10 4.29L11 4.21L12 4.01L13 3.78L14 4.52L15 4.51L16 4.48L17 4.43L18 4.38L19 3.96L20 3.49L21 2.39L22 1.66L23 0.84L24 0.66L25 0.53L26 0.5L27 1L28 1.23L29 2.21"/></svg></td></tr>
+              <tr><th scope="row">Paper void fill 70 gsm</th><td class="dash-c-sku"><code>LS-VF-7045</code></td><td class="num dash-c-units">1,240</td><td class="num">€14,880</td><td class="num dash-c-delta">−3.1%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 3.8L1 2.42L2 1.89L3 2.54L4 2.59L5 2.29L6 1.79L7 1.23L8 1.32L9 1.73L10 1.63L11 1.56L12 1.37L13 1.36L14 2.23L15 2.97L16 2.51L17 2.62L18 2.58L19 3.08L20 3.24L21 2.72L22 1.95L23 1.37L24 1.21L25 1.16L26 0.61L27 0.68L28 0.5L29 1.29"/></svg></td></tr>
+              <tr><th scope="row">Mailer bag 250 × 350 mm, recycled</th><td class="dash-c-sku"><code>LS-MB-2535</code></td><td class="num dash-c-units">96,000</td><td class="num">€11,520</td><td class="num dash-c-delta">−18.4%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0.54L1 0.58L2 0.5L3 1.29L4 1.25L5 1.72L6 2.09L7 2.1L8 1.97L9 2.31L10 2.45L11 2.57L12 2.33L13 2.71L14 3.68L15 4.05L16 4.22L17 4.26L18 4.14L19 3.75L20 3.85L21 4.21L22 5.21L23 6.04L24 6.37L25 6.75L26 8.47L27 9.5L28 9.5L29 9.5"/></svg></td></tr>
+              <tr><th scope="row">Corner guard 35 × 35 × 1000 mm</th><td class="dash-c-sku"><code>LS-CG-3510</code></td><td class="num dash-c-units">14,200</td><td class="num">€8,946</td><td class="num dash-c-delta">+2.4%</td><td class="dash-c-spark"><svg class="dash-spark" viewBox="0 0 29 10" preserveAspectRatio="none" aria-hidden="true"><path d="M0 2.66L1 2.06L2 2.16L3 2.84L4 2.9L5 2.94L6 2.84L7 3.05L8 3.45L9 3.11L10 3.01L11 2.95L12 2.9L13 3.15L14 3.41L15 3.4L16 3.67L17 3.72L18 3.63L19 3.54L20 2.88L21 2.03L22 1.59L23 1L24 0.85L25 0.9L26 0.5L27 1.17L28 1.55L29 2.12"/></svg></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="dash-panel dash-stock">
+          <div class="dash-panel__h"><b>Stock alerts</b><span>Riga warehouse</span></div>
+          <ul class="dash-alerts">
+            <li data-s="out"><svg class="ic" aria-hidden="true"><use href="#xi-x"/></svg><b>Mailer bag 250 × 350 mm, recycled</b><em>Out of stock</em><span>Next delivery 4 Dec. 14 orders are waiting.</span></li>
+            <li data-s="low"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-warn"/></svg><b>Stretch film 500 mm, 23 µm</b><em>Low stock</em><span>42 rolls left, about 3 days of sales.</span></li>
+            <li data-s="low"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-warn"/></svg><b>Shipping carton 400 × 300 × 200 mm</b><em>Low stock</em><span>1,150 left, about 6 days of sales.</span></li>
+            <li data-s="ok"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><b>Paper void fill 70 gsm</b><em>Reorder placed</em><span>PO-2291 arrives 2 Dec.</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</article>
+
+<article class="xb xb--light" data-xb="chat">
+  <div class="xb__pin"><div class="xb__unit">
+    <header class="xb__cap"><h3>Veikala asistents</h3><p>Atbild no veikala dokumentiem un norāda avotu. Cenu piedāvājumi nonāk pie pārdošanas darbinieka.</p></header>
+    <div class="xb__stage"><div class="xb__win">
+      <div class="xb__bar" aria-hidden="true"><span class="xb__url"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg>lumen-supply.example/tape/packing-tape-48-66-clear</span></div>
+      <div class="xb__app shop" role="group" aria-label="Parauga veikala produkta lapa ar asistenta paneli, kas atbild uz piegādes jautājumu un sagatavo cenu piedāvājumu">
+        <div class="shop-page">
+          <div class="shop-top">
+            <span class="shop-logo">Lumen Supply</span>
+            <span class="shop-search" aria-hidden="true"><svg class="ic" aria-hidden="true"><use href="#xi-search"/></svg>Search 2,400 products</span>
+            <span class="shop-links" aria-hidden="true"><span>Price list</span><span><svg class="ic" aria-hidden="true"><use href="#xi-user"/></svg>Account</span><span class="shop-cart"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-cart"/></svg>Cart<i>3</i></span></span>
+          </div>
+          <div class="shop-cats" aria-hidden="true"><span>Cartons</span><span class="is-on">Tape</span><span>Stretch film</span><span>Mailers</span><span>Void fill</span><span>Pallet wrap</span></div>
+          <div class="shop-body">
+            <p class="shop-crumbs">Home<i>/</i>Tape<i>/</i>Packing tape<i>/</i><b>48 mm × 66 m, clear</b></p>
+            <div class="shop-prod">
+              <div class="shop-plate">
+                <p class="shop-plate__top"><span>Packing tape</span><code>LS-PT-4866</code></p>
+                <p class="shop-plate__dim">48&nbsp;mm&nbsp;× 66&nbsp;m<small>Clear, low noise</small></p>
+                <dl class="shop-plate__units"><div><dt>Roll</dt><dd>0.24 kg</dd></div><div><dt>Carton</dt><dd>36 rolls</dd></div><div><dt>Pallet</dt><dd>96 cartons</dd></div></dl>
+              </div>
+              <div class="shop-info">
+                <p class="shop-title">Packing tape 48 mm × 66 m, clear, low noise</p>
+                <p class="shop-meta"><span>SKU <code>LS-PT-4866</code></span><span class="shop-stock"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>In stock, 312 cartons in Riga</span></p>
+                <table class="shop-prices">
+                  <caption>Price per carton of 36 rolls, excluding VAT</caption>
+                  <thead><tr><th scope="col">Quantity</th><th scope="col" class="num">Per carton</th><th scope="col" class="num">Per roll</th></tr></thead>
+                  <tbody><tr><th scope="row">1 to 9 cartons</th><td class="num">€46.80</td><td class="num">€1.30</td></tr><tr><th scope="row">10 to 39 cartons</th><td class="num">€42.60</td><td class="num">€1.18</td></tr><tr class="is-tier"><th scope="row">40 to 99 cartons</th><td class="num">€38.40</td><td class="num">€1.07</td></tr><tr><th scope="row">100 cartons or more</th><td class="num">€35.20</td><td class="num">€0.98</td></tr></tbody>
+                </table>
+                <p class="shop-buy" aria-hidden="true"><span class="shop-qty"><span>−</span><b>10</b><span>+</span></span><span class="shop-btn">Add to cart</span><span class="shop-btn shop-btn--line">Request a quote</span></p>
+                <dl class="shop-spec"><div><dt>Width</dt><dd>48 mm</dd></div><div><dt>Length</dt><dd>66 m</dd></div><div><dt>Film</dt><dd>Polypropylene, 28 µm</dd></div><div><dt>Adhesive</dt><dd>Acrylic, low noise</dd></div><div><dt>Core</dt><dd>76 mm</dd></div><div><dt>Carton</dt><dd>36 rolls, 9.4 kg</dd></div><div><dt>Pallet</dt><dd>96 cartons</dd></div><div><dt>Shelf life</dt><dd>24 months</dd></div></dl>
+              </div>
+            </div>
+            <div class="shop-more">
+              <p><b>Delivery</b>Ordered before 14:00, shipped from Riga the same day. Estonia and Lithuania take 1 to 2 working days.</p>
+              <p><b>Documents</b><span class="shop-docs"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-doc"/></svg>Shipping terms.pdf</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-doc"/></svg>Technical data sheet.pdf</span></span></p>
+            </div>
+          </div>
+        </div>
+        <div class="ai" data-run>
+          <div class="ai-head"><span class="ai-head__ic"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-chat"/></svg></span><p><b>Lumen assistant</b><span>Answers from 14 documents</span></p><span class="xb-tag">Parauga dati</span></div>
+          <div class="ai-log"><div class="ai-log__in">
+            <p class="ai-msg ai-msg--u" data-m="u">Do you deliver to Tartu? How fast?</p>
+            <div class="ai-msg ai-msg--a" data-m="a"><p class="ai-bub">Yes. Orders confirmed before 14:00 leave Riga the same day and reach Tartu in 1 to 2 working days. Pallet delivery to Estonia is €45, free on orders over €2,000.</p><span class="ai-src"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-doc"/></svg>Shipping terms.pdf, p. 2</span></div>
+            <p class="ai-msg ai-msg--u" data-m="u">I need 40 cartons. What would that cost?</p>
+            <div class="ai-msg ai-msg--a ai-msg--wide" data-m="a" data-tier><p class="ai-bub">That is the 40 to 99 tier, €38.40 per carton. Here is a quote with delivery to Tartu.</p>
+              <div class="ai-quote">
+                <p class="ai-quote__h"><b>Quote</b><code>Q-2611-0407</code></p>
+                <p class="ai-quote__r"><span>Packing tape 48 mm × 66 m, clear</span><small>40 cartons at €38.40</small><b>€1,536.00</b></p>
+                <p class="ai-quote__r"><span>Pallet delivery to Tartu</span><small>1 pallet, 1 to 2 working days</small><b>€45.00</b></p>
+                <p class="ai-quote__t"><span>Total excluding VAT</span><b>€1,581.00</b></p>
+                <p class="ai-quote__f"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Prices checked against the live price list</p>
+              </div>
+            </div>
+            <p class="ai-msg ai-msg--u" data-m="u">Looks good. Send it to your sales team.</p>
+            <p class="ai-done" data-m="d"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Sent to sales. Lead #4821 created in CRM</p>
+          </div></div>
+          <div class="ai-compose" aria-hidden="true"><span class="ai-input">Ask about this product</span><span class="ai-send"><svg class="ic" aria-hidden="true"><use href="#xi-send"/></svg></span></div>
+        </div>
+      </div>
+    </div></div>
+  </div></div>
+</article>
+
+<article class="xb" data-xb="sec">
+  <div class="xb__pin"><div class="xb__unit">
+    <header class="xb__cap"><h3>Drošības pārbaude</h3><p>Atradumi sakārtoti pēc nopietnības. Katrs tiek salabots un pārbaudīts vēlreiz, pierādījumi paliek atskaitē.</p></header>
+    <div class="xb__stage"><div class="xb__win">
+      <div class="xb__bar" aria-hidden="true"><span class="xb__url"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-lock"/></svg>reports.lumen-supply.example/security/2026-11</span></div>
+      <div class="xb__app sec" role="group" aria-label="Parauga drošības pārbaudes atskaite Lumen Supply interneta veikalam, visi seši atradumi salaboti un pārbaudīti vēlreiz" data-start="41" data-pass="80">
+        <div class="sec-top">
+          <span class="sec-logo"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-shield"/></svg></span><span class="sec-crumb">Security review<i>/</i><b>Lumen Supply web shop</b></span><span class="xb-tag">Parauga dati</span>
+          <span class="sec-when">Tested 9 Nov 2026, tested again 21 Nov 2026</span>
+        </div>
+        <div class="sec-main">
+          <div class="sec-side" data-run>
+            <div class="sec-score">
+              <span class="sec-l">Security score</span>
+              <p class="sec-score__v"><b data-sec-score>96</b><span>of 100</span><em class="sec-state" data-sec-state data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p>
+              <div class="sec-meter" aria-hidden="true"><i data-sec-meter style="--v:0.96"></i><u style="--v:.8"></u></div>
+              <p class="sec-meter__k" aria-hidden="true"><span>0</span><span style="--v:.8">Pass mark 80</span><span>100</span></p>
+            </div>
+            <div class="sec-block">
+              <span class="sec-l">Open findings</span>
+              <ul class="sec-open">
+                <li><span class="sec-sev" data-sev="critical"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Critical</span><b data-sec-open="critical" data-n="1">0</b><span>of 1</span></li>
+                <li><span class="sec-sev" data-sev="high"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>High</span><b data-sec-open="high" data-n="2">0</b><span>of 2</span></li>
+                <li><span class="sec-sev" data-sev="medium"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Medium</span><b data-sec-open="medium" data-n="2">0</b><span>of 2</span></li>
+                <li><span class="sec-sev" data-sev="low"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Low</span><b data-sec-open="low" data-n="1">0</b><span>of 1</span></li>
+              </ul>
+            </div>
+            <div class="sec-block sec-block--hd">
+              <span class="sec-l">Response headers</span>
+              <ul class="sec-hd">
+                <li><code>strict-transport-security</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+                <li><code>content-security-policy</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+                <li><code>x-content-type-options</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+                <li><code>x-frame-options</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+                <li><code>referrer-policy</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+                <li><code>permissions-policy</code><em class="sec-state" data-sec-hd data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Set</span></em></li>
+              </ul>
+            </div>
+            <p class="sec-tests"><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span data-sec-tests>48 of 48 checks passing</span></em></p>
+          </div>
+          <div class="sec-list">
+            <div class="sec-list__h"><b>Findings</b><span>Ranked by severity</span></div>
+            <ol class="sec-rows">
+              <li class="sec-row is-sel" data-pts="20" data-sev="critical"><code>LS-SEC-01</code><span class="sec-sev" data-sev="critical"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Critical</span><p><b>Database backup readable from the web</b><span><code>/backups/shop-2026-10-31.sql.gz</code><i data-sec-fix>Moved to private storage, path denied</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+              <li class="sec-row" data-pts="12" data-sev="high"><code>LS-SEC-02</code><span class="sec-sev" data-sev="high"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>High</span><p><b>Outdated checkout package with a known vulnerability</b><span><code>lumen/checkout-bridge 2.3.1</code><i data-sec-fix>Updated to 2.6.0, checkout tests pass</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+              <li class="sec-row" data-pts="10" data-sev="high"><code>LS-SEC-03</code><span class="sec-sev" data-sev="high"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>High</span><p><b>Admin login accepts unlimited attempts</b><span><code>POST /admin/login</code><i data-sec-fix>5 tries per 15 minutes, two-factor for admins</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+              <li class="sec-row" data-pts="6" data-sev="medium"><code>LS-SEC-04</code><span class="sec-sev" data-sev="medium"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Medium</span><p><b>Security headers missing on every page</b><span><code>6 response headers</code><i data-sec-fix>All 6 headers set at the web server</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+              <li class="sec-row" data-pts="5" data-sev="medium"><code>LS-SEC-05</code><span class="sec-sev" data-sev="medium"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Medium</span><p><b>Session cookie sent without Secure and SameSite</b><span><code>set-cookie: SESSID</code><i data-sec-fix>Secure and SameSite flags set</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+              <li class="sec-row" data-pts="2" data-sev="low"><code>LS-SEC-06</code><span class="sec-sev" data-sev="low"><i aria-hidden="true"><u></u><u></u><u></u><u></u></i>Low</span><p><b>Server and PHP versions shown in responses</b><span><code>server, x-powered-by</code><i data-sec-fix>Version banners removed</i></span></p><em class="sec-state" data-sec-st data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Fixed</span></em></li>
+            </ol>
+          </div>
+          <div class="sec-ev">
+            <div class="sec-ev__h"><b>Evidence</b><code data-sec-ev-id>LS-SEC-01</code><span>Lines marked − are from the first test, lines marked + from the second</span></div>
+            <div class="sec-evi" data-ev="LS-SEC-01">
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ curl -sI https://lumen-supply.example/backups/shop-2026-10-31.sql.gz</span><span class="sec-diff__del"><i>−</i>HTTP/2 200</span><span class="sec-diff__del"><i>−</i>content-length: 48210344</span><span class="sec-diff__add"><i>+</i>HTTP/2 404</span><span class="sec-diff__add"><i>+</i>nginx: location ^~ /backups/ { deny all; }</span><span class="sec-diff__add"><i>+</i>backups now go to private storage, kept 30 days</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #412 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 10 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Regression test</b><code>tests/security/BackupPathTest.php</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="b">public</span> <span class="b">function</span> testBackupsAreNotServed(): <span class="b">void</span>
+{
+    <span class="k">$r</span> = <span class="k">$this</span>-&gt;get(<span class="b">self</span>::OLD_BACKUP_URL);
+    <span class="k">$r</span>-&gt;assertStatus(<span class="n">404</span>);
+    <span class="k">$this</span>-&gt;assertNoArchivesIn(<span class="b">self</span>::WEB_ROOT);
+}</pre></div>
+            </div>
+            <div class="sec-evi" data-ev="LS-SEC-02" hidden>
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ composer audit</span><span class="sec-diff__del"><i>−</i>lumen/checkout-bridge 2.3.1</span><span class="sec-diff__del"><i>−</i>CVE-2026-00000 (sample id), SQL injection in order lookup</span><span class="sec-diff__add"><i>+</i>lumen/checkout-bridge 2.6.0</span><span class="sec-diff__add"><i>+</i>No security vulnerability advisories found</span><span class="sec-diff__add"><i>+</i>212 of 212 checkout tests passing</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #415 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 12 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Runs in CI on every push</b><code>.gitlab-ci.yml</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="k">security:</span>
+<span class="k">  stage:</span> test
+<span class="k">  script:</span>
+    - composer audit --locked
+    - vendor/bin/phpunit --testsuite checkout</pre></div>
+            </div>
+            <div class="sec-evi" data-ev="LS-SEC-03" hidden>
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ k6 run login-burst.js   # 500 attempts in 60 s</span><span class="sec-diff__del"><i>−</i>500 x HTTP 401, 0 blocked</span><span class="sec-diff__add"><i>+</i>5 x HTTP 401, then 495 x HTTP 429</span><span class="sec-diff__add"><i>+</i>retry-after: 900</span><span class="sec-diff__add"><i>+</i>two-factor required for 4 of 4 admin accounts</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #417 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 12 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Regression test</b><code>tests/security/LoginRateLimitTest.php</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="b">public</span> <span class="b">function</span> testSixthAttemptIsBlocked(): <span class="b">void</span>
+{
+    <span class="b">foreach</span> (range(<span class="n">1</span>, <span class="n">5</span>) <span class="b">as</span> <span class="k">$i</span>) {
+        <span class="k">$this</span>-&gt;badLogin()-&gt;assertStatus(<span class="n">401</span>);
+    }
+    <span class="k">$this</span>-&gt;badLogin()-&gt;assertStatus(<span class="n">429</span>);
+}</pre></div>
+            </div>
+            <div class="sec-evi" data-ev="LS-SEC-04" hidden>
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ curl -sI https://lumen-supply.example/</span><span class="sec-diff__del"><i>−</i>none of the 6 headers below were sent</span><span class="sec-diff__add"><i>+</i>strict-transport-security: max-age=63072000</span><span class="sec-diff__add"><i>+</i>content-security-policy: default-src 'self'</span><span class="sec-diff__add"><i>+</i>x-content-type-options: nosniff</span><span class="sec-diff__add"><i>+</i>x-frame-options: DENY</span><span class="sec-diff__add"><i>+</i>referrer-policy: strict-origin-when-cross-origin</span><span class="sec-diff__add"><i>+</i>permissions-policy: camera=(), geolocation=()</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #418 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 13 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Regression test</b><code>tests/security/HeadersTest.php</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="b">public</span> <span class="b">function</span> testSecurityHeadersAreSent(): <span class="b">void</span>
+{
+    <span class="k">$r</span> = <span class="k">$this</span>-&gt;get(<span class="s">'/'</span>);
+    <span class="b">foreach</span> (<span class="b">self</span>::REQUIRED <span class="b">as</span> <span class="k">$name</span>) {
+        <span class="k">$r</span>-&gt;assertHeader(<span class="k">$name</span>);
+    }
+}</pre></div>
+            </div>
+            <div class="sec-evi" data-ev="LS-SEC-05" hidden>
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ curl -sI https://lumen-supply.example/account | grep -i set-cookie</span><span class="sec-diff__del"><i>−</i>set-cookie: SESSID=…; path=/</span><span class="sec-diff__add"><i>+</i>set-cookie: __Host-SESSID=…; path=/; Secure; HttpOnly; SameSite=Lax</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #419 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 13 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Regression test</b><code>tests/security/SessionCookieTest.php</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="b">public</span> <span class="b">function</span> testSessionCookieFlags(): <span class="b">void</span>
+{
+    <span class="k">$c</span> = <span class="k">$this</span>-&gt;sessionCookie(<span class="s">'/account'</span>);
+    <span class="k">$this</span>-&gt;assertTrue(<span class="k">$c</span>-&gt;isSecure() &amp;&amp; <span class="k">$c</span>-&gt;isHttpOnly());
+    <span class="k">$this</span>-&gt;assertSame(<span class="s">'lax'</span>, <span class="k">$c</span>-&gt;getSameSite());
+}</pre></div>
+            </div>
+            <div class="sec-evi" data-ev="LS-SEC-06" hidden>
+              <div class="sec-evi__a"><pre class="sec-diff"><span class="sec-diff__cmd">$ curl -sI https://lumen-supply.example/ | grep -iE "server|powered"</span><span class="sec-diff__del"><i>−</i>server: nginx/1.24.0</span><span class="sec-diff__del"><i>−</i>x-powered-by: PHP/8.3.4</span><span class="sec-diff__add"><i>+</i>server: nginx</span></pre><p class="sec-fixmeta"><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Merged in PR #420 after review</span><span><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg>Deployed 17 Nov 2026</span></p></div>
+              <div class="sec-evi__b"><p class="sec-test"><b>Regression test</b><code>tests/security/ServerBannerTest.php</code><em class="sec-state" data-s="pass"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-check"/></svg><span>Passing</span></em></p><pre class="sec-code"><span class="b">public</span> <span class="b">function</span> testNoVersionBanners(): <span class="b">void</span>
+{
+    <span class="k">$r</span> = <span class="k">$this</span>-&gt;get(<span class="s">'/'</span>);
+    <span class="k">$r</span>-&gt;assertHeader(<span class="s">'server'</span>, <span class="s">'nginx'</span>);
+    <span class="k">$r</span>-&gt;assertHeaderMissing(<span class="s">'x-powered-by'</span>);
+}</pre></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </div></div>
+</article>
+</section>
+  <!--/EXAMPLES-->
+
+  <section class="about" id="about" aria-labelledby="about-h">
+    <div class="about__id">
+      <img src="/media/guntis.webp" width="400" height="400" alt="Guntis Jakovins" loading="lazy">
+      <p><b>Guntis Jakovins</b><span>Programmētājs, Rīga</span></p>
+    </div>
+    <div class="about__body">
+      <h2 id="about-h" class="h2">Par mani</h2>
+      <p class="about__statement">mezabirza.lv vadošais izstrādātājs kopš 2020. gada. Ikdienā veidoju lielas Drupal platformas starptautiskiem zīmoliem. Brīvajā laikā laižu klajā lietotnes un video, tādus kā augstāk.</p>
+      <p class="about__more">Strādāju latviski un angliski, attālināti vai Rīgā. Uzņēmumiem, aģentūrām, kurām vajag izstrādātāju zem sava vārda, un komandām, kas meklē darbinieku. Visa mana pieredze ir <a href="https://www.linkedin.com/in/guntis-jakovins-71779412a">LinkedIn</a>.</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h" class="h2">Aprakstiet problēmu.</h2>
+    <p class="lede">Pietiek ar dažiem teikumiem, latviski vai angliski.</p>
+    <p class="contact__mail"><a class="mail" href="mailto:develop@guncha.dev">develop@guncha.dev</a></p>
+    <div class="contact__row">
+      <button class="btn btn--line btn--sm" type="button" data-copy="develop@guncha.dev" data-copied="Nokopēts"><svg class="ic" aria-hidden="true"><use href="/assets/icons.svg#i-copy"/></svg><span data-copy-label aria-live="polite">Kopēt adresi</span></button>
+      <a href="https://www.linkedin.com/in/guntis-jakovins-71779412a">LinkedIn</a>
+      <a href="https://github.com/guncha25">GitHub</a>
+      <a href="https://www.drupal.org/u/guncha25">Drupal.org</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>© 2026 Guntis Jakovins</p>
+  <ul aria-label="Lietotņu politikas un atbalsts">
+    <li><a id="privacy" href="/privacy/">Lietotņu privātuma politika</a></li>
+    <li><a id="terms" href="/terms/">Lietošanas noteikumi</a></li>
+    <li><a href="/audia/">Audia atbalsts</a></li>
+    <li><a href="https://kettle-reminder.app/">Kettle atbalsts</a></li>
+    <li><a href="/" hreflang="en" lang="en">English</a></li>
+  </ul>
+</footer>
+
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script src="/assets/vendor/lenis.min.js" defer></script>
+<script src="/assets/site.js?v=16" defer></script>
+<script src="/assets/world.js?v=2" defer></script>
+<script src="/assets/examples.js?v=2" defer></script>
+</body>
+</html>
